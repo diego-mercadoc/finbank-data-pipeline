@@ -1,0 +1,384 @@
+{
+  "profile": "full",
+  "startedUtc": "2026-11-28T00:29:25.754530+00:00",
+  "checks": [
+    {
+      "check": "movimientos_unicos",
+      "observed": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "obligaciones_unicas",
+      "observed": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "movimientos_referencias",
+      "observed": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "montos_positivos",
+      "observed": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "mora_rango",
+      "observed": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "cuarentena_semilla",
+      "observed": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "check": "fraude_semilla",
+      "observed": 1,
+      "expected": 1,
+      "passed": true
+    },
+    {
+      "check": "gold_sin_pii_directa",
+      "observed": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "check": "cltv_conciliado",
+      "observed": 0,
+      "expected": 0,
+      "passed": true
+    }
+  ],
+  "publicationCommitted": true,
+  "counts": {
+    "silver.clientes": 10000,
+    "silver.productos": 50,
+    "silver.sucursales": 200,
+    "silver.movimientos": 499998,
+    "silver.obligaciones": 30000,
+    "silver.comisiones": 80000,
+    "silver.rechazos": 3,
+    "gold.dim_clientes": 10000,
+    "gold.dim_productos": 50,
+    "gold.dim_geografia": 5,
+    "gold.dim_canal": 4,
+    "gold.fact_transacciones": 499998,
+    "gold.fact_cartera": 30000,
+    "gold.fact_rentabilidad_cliente": 150000,
+    "gold.kpis_diarios_cartera": 340,
+    "gold.agregado_regulatorio_diario": 190312,
+    "gold.cuentas_activas_por_producto": 22300,
+    "gold.perfil_comercial": 10000
+  },
+  "nulls": {
+    "TB_CLIENTES_CORE": {
+      "rows": 10000,
+      "columns": {
+        "id_cli": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "nomb_cli": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "apell_cli": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "tip_doc": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "num_doc": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "fec_nac": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "fec_alta": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "cod_segmento": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "score_buro": {
+          "nulls": 511,
+          "ratio": 0.0511
+        },
+        "ciudad_res": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "depto_res": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "estado_cli": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "canal_adquis": {
+          "nulls": 532,
+          "ratio": 0.0532
+        }
+      }
+    },
+    "TB_PRODUCTOS_CAT": {
+      "rows": 50,
+      "columns": {
+        "cod_prod": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "desc_prod": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "tip_prod": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "tasa_ea": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "plazo_max_meses": {
+          "nulls": 35,
+          "ratio": 0.7
+        },
+        "cuota_min": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "comision_admin": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "estado_prod": {
+          "nulls": 0,
+          "ratio": 0.0
+        }
+      }
+    },
+    "TB_MOV_FINANCIEROS": {
+      "rows": 500001,
+      "columns": {
+        "id_mov": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "id_cli": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "cod_prod": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "num_cuenta": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "fec_mov": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "hra_mov": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "vr_mov": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "tip_mov": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "cod_canal": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "cod_ciudad": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "cod_estado_mov": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "id_dispositivo": {
+          "nulls": 24932,
+          "ratio": 0.049864
+        }
+      }
+    },
+    "TB_OBLIGACIONES": {
+      "rows": 30000,
+      "columns": {
+        "id_oblig": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "id_cli": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "cod_prod": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "vr_aprobado": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "vr_desembolsado": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "sdo_capital": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "vr_cuota": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "fec_desembolso": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "fec_venc": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "dias_mora_act": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "num_cuotas_pend": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "calif_riesgo": {
+          "nulls": 1542,
+          "ratio": 0.0514
+        }
+      }
+    },
+    "TB_SUCURSALES_RED": {
+      "rows": 200,
+      "columns": {
+        "cod_suc": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "nom_suc": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "tip_punto": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "ciudad": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "depto": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "latitud": {
+          "nulls": 11,
+          "ratio": 0.055
+        },
+        "longitud": {
+          "nulls": 8,
+          "ratio": 0.04
+        },
+        "activo": {
+          "nulls": 0,
+          "ratio": 0.0
+        }
+      }
+    },
+    "TB_COMISIONES_LOG": {
+      "rows": 80000,
+      "columns": {
+        "id_comision": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "id_cli": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "cod_prod": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "fec_cobro": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "vr_comision": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "tip_comision": {
+          "nulls": 0,
+          "ratio": 0.0
+        },
+        "estado_cobro": {
+          "nulls": 0,
+          "ratio": 0.0
+        }
+      }
+    }
+  },
+  "rejects": [
+    {
+      "tabla": "TB_MOV_FINANCIEROS",
+      "clave": 10,
+      "motivo": "fecha_fuera_de_rango"
+    },
+    {
+      "tabla": "TB_MOV_FINANCIEROS",
+      "clave": 11,
+      "motivo": "monto_no_positivo"
+    },
+    {
+      "tabla": "TB_MOV_FINANCIEROS",
+      "clave": 12,
+      "motivo": "canal_desconocido"
+    }
+  ],
+  "kpi_obligacion_1": [
+    {
+      "fecha": "2026-11-20",
+      "cod_prod": 1,
+      "segmento": "Básico",
+      "ciudad": "CTG",
+      "obligaciones_activas": 56,
+      "cartera_cop": "147157338.00",
+      "cartera_mora_cop": "30508313.00",
+      "tasa_mora_pct": "20.73",
+      "clientes_mora": 13
+    }
+  ],
+  "finishedUtc": "2026-11-28T00:30:33.388845+00:00"
+}

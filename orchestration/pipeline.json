@@ -1,0 +1,16 @@
+{
+  "name": "finbank_medallion",
+  "timezone": "America/Mexico_City",
+  "cron": "0 2 * * *",
+  "attempts": 3,
+  "local_initial_retry_seconds": 1,
+  "cloud_initial_retry_seconds": 30,
+  "preceding_completed_runs": 7,
+  "volume_change_threshold": 0.30,
+  "tasks": [
+    {"name": "bronze", "depends_on": [], "statement_timeout_ms": 240000},
+    {"name": "silver", "depends_on": ["bronze"], "statement_timeout_ms": 300000},
+    {"name": "gold", "depends_on": ["silver"], "statement_timeout_ms": 240000},
+    {"name": "calidad", "depends_on": ["gold"], "statement_timeout_ms": 120000}
+  ]
+}

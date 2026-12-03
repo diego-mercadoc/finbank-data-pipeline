@@ -1,0 +1,16 @@
+{
+  "runId": "c0b6a6b2-f6bf-4f4f-9cd2-5a7a11a6a708",
+  "status": "Succeeded",
+  "activities": [
+    {
+      "name": "Preparar",
+      "state": "Succeeded",
+      "message": ""
+    },
+    {
+      "name": "SiHayCambios",
+      "state": "Succeeded",
+      "message": ""
+    }
+  ]
+}

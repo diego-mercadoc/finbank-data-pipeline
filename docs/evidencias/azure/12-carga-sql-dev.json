@@ -1,0 +1,14 @@
+{
+  "database": "finbank-origen",
+  "schema": "origen_dev",
+  "profile": "dev",
+  "counts": {
+    "TB_CLIENTES_CORE": 150,
+    "TB_PRODUCTOS_CAT": 12,
+    "TB_SUCURSALES_RED": 20,
+    "TB_MOV_FINANCIEROS": 6500,
+    "TB_OBLIGACIONES": 450,
+    "TB_COMISIONES_LOG": 1000
+  },
+  "total": 8132
+}

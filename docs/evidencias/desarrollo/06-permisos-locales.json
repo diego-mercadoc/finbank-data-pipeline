@@ -1,0 +1,70 @@
+[
+  {
+    "rol": "administrador",
+    "identidad": "demo_owner",
+    "propietario_bd": true
+  },
+  {
+    "rol": "finbank_analista",
+    "objeto": "gold.kpis_diarios_cartera",
+    "accion": "SELECT",
+    "resultado": "autorizado",
+    "sqlstate": null,
+    "filas": 69,
+    "fecha": "2026-11-26 23:38:45.977353+00:00"
+  },
+  {
+    "rol": "finbank_analista",
+    "objeto": "bronze.cambios",
+    "accion": "SELECT",
+    "resultado": "denegado",
+    "sqlstate": "42501",
+    "filas": null,
+    "fecha": "2026-11-26 23:38:45.980986+00:00"
+  },
+  {
+    "rol": "finbank_analista",
+    "objeto": "silver.clientes",
+    "accion": "SELECT",
+    "resultado": "denegado",
+    "sqlstate": "42501",
+    "filas": null,
+    "fecha": "2026-11-26 23:38:45.982529+00:00"
+  },
+  {
+    "rol": "finbank_analista",
+    "objeto": "gold.fact_cartera",
+    "accion": "UPDATE",
+    "resultado": "denegado",
+    "sqlstate": "42501",
+    "filas": null,
+    "fecha": "2026-11-26 23:38:45.983639+00:00"
+  },
+  {
+    "rol": "finbank_ingeniero",
+    "objeto": "bronze.cambios",
+    "accion": "SELECT",
+    "resultado": "autorizado",
+    "sqlstate": null,
+    "filas": 8236,
+    "fecha": "2026-11-26 23:38:45.985279+00:00"
+  },
+  {
+    "rol": "finbank_ingeniero",
+    "objeto": "silver.clientes",
+    "accion": "UPDATE",
+    "resultado": "autorizado",
+    "sqlstate": null,
+    "filas": 1,
+    "fecha": "2026-11-26 23:38:45.986328+00:00"
+  },
+  {
+    "rol": "finbank_ingeniero",
+    "objeto": "gold.fact_cartera",
+    "accion": "UPDATE",
+    "resultado": "autorizado",
+    "sqlstate": null,
+    "filas": 1,
+    "fecha": "2026-11-26 23:38:45.987252+00:00"
+  }
+]

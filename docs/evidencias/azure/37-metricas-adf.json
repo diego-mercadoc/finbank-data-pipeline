@@ -1,0 +1,107 @@
+{
+  "bronce_inicial": {
+    "pipeline": "FinBankBronzeIncremental",
+    "runId": "dcd3466f-1d4a-4662-9bee-a0278eadbb98",
+    "status": "Succeeded",
+    "startUtc": "2026-11-28T00:09:40.8345298Z",
+    "endUtc": "2026-11-28T00:14:58.429363Z",
+    "durationMs": 317594,
+    "copyTotals": {
+      "rowsRead": 620250,
+      "rowsCopied": 620250,
+      "filesWritten": 6,
+      "dataRead": 165723306,
+      "dataWritten": 27830533
+    }
+  },
+  "staging_inicial": {
+    "pipeline": "FinBankBronzeToStage_stage",
+    "runId": "0213f502-fe29-4d62-bb22-041110556cef",
+    "status": "Succeeded",
+    "startUtc": "2026-11-28T00:15:10.9096104Z",
+    "endUtc": "2026-11-28T00:17:33.4491282Z",
+    "durationMs": 142539,
+    "copyTotals": {
+      "rowsRead": 620250,
+      "rowsCopied": 620250,
+      "filesWritten": 0,
+      "dataRead": 55685054,
+      "dataWritten": 83094806
+    }
+  },
+  "bronze_incremental": {
+    "pipeline": "FinBankBronzeIncremental",
+    "runId": "aab5eb73-c854-42ff-974d-75a33ba9bd74",
+    "status": "Succeeded",
+    "startUtc": "2026-11-28T00:21:40.1829628Z",
+    "endUtc": "2026-11-28T00:25:26.5315524Z",
+    "durationMs": 226348,
+    "copyTotals": {
+      "rowsRead": 2,
+      "rowsCopied": 2,
+      "filesWritten": 2,
+      "dataRead": 532,
+      "dataWritten": 7169
+    }
+  },
+  "publicacion_inicial": {
+    "pipeline": "FinBankPublicarSilverGold",
+    "runId": "e1e48d7b-9332-40c6-825d-9ba518345061",
+    "status": "Succeeded",
+    "startUtc": "2026-11-28T00:21:03.4793088Z",
+    "endUtc": "2026-11-28T00:29:19.4409036Z",
+    "durationMs": 495961,
+    "copyTotals": {
+      "rowsRead": 1533258,
+      "rowsCopied": 1533258,
+      "filesWritten": 18,
+      "dataRead": 407058892,
+      "dataWritten": 95635940
+    }
+  },
+  "sin_cambios": {
+    "pipeline": "FinBankBronzeIncremental",
+    "runId": "a602893b-a775-4041-b7c9-fb2e82447efd",
+    "status": "Succeeded",
+    "startUtc": "2026-11-28T00:26:36.1647982Z",
+    "endUtc": "2026-11-28T00:26:43.3102406Z",
+    "durationMs": 7145,
+    "copyTotals": {
+      "rowsRead": 0,
+      "rowsCopied": 0,
+      "filesWritten": 0,
+      "dataRead": 0,
+      "dataWritten": 0
+    }
+  },
+  "prueba_permisos_adls": {
+    "pipeline": "FinBankVerificarAccesoAdls",
+    "runId": "58799345-c7b9-4cd0-b03b-c320a7a82b77",
+    "status": "Failed",
+    "startUtc": "2026-11-28T00:26:33.7437903Z",
+    "endUtc": "2026-11-28T00:26:53.2991187Z",
+    "durationMs": 19555,
+    "copyTotals": {
+      "rowsRead": 0,
+      "rowsCopied": 0,
+      "filesWritten": 0,
+      "dataRead": 0,
+      "dataWritten": 0
+    }
+  },
+  "prueba_volumen": {
+    "pipeline": "FinBankAvisoVolumen",
+    "runId": "fcdddb2e-003b-41de-8b0a-dff88839b105",
+    "status": "Succeeded",
+    "startUtc": "2026-11-28T00:39:07.1217329Z",
+    "endUtc": "2026-11-28T00:39:15.8621957Z",
+    "durationMs": 8740,
+    "copyTotals": {
+      "rowsRead": 0,
+      "rowsCopied": 0,
+      "filesWritten": 0,
+      "dataRead": 0,
+      "dataWritten": 0
+    }
+  }
+}

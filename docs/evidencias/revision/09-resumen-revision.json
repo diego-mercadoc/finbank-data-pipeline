@@ -1,0 +1,275 @@
+{
+  "fecha_local": "2026-11-26",
+  "volumen_completo": {
+    "clon": "846841e",
+    "escenarios": {
+      "inicial": {
+        "ejecucion": "1cd38ea3-8210-4f46-9d53-e9a3f555fb02",
+        "filas_bronze": 620250,
+        "pruebas_aprobadas": 9,
+        "rechazos": 3,
+        "etapas": [
+          {
+            "ejecucion": "1cd38ea3-8210-4f46-9d53-e9a3f555fb02",
+            "etapa": "bronze",
+            "intento": 1,
+            "inicio": "2026-11-27 00:39:00.594354+00:00",
+            "fin": "2026-11-27 00:39:18.251768+00:00",
+            "filas": 620250,
+            "estado": "exito",
+            "detalle": null
+          },
+          {
+            "ejecucion": "1cd38ea3-8210-4f46-9d53-e9a3f555fb02",
+            "etapa": "silver",
+            "intento": 1,
+            "inicio": "2026-11-27 00:39:18.252767+00:00",
+            "fin": "2026-11-27 00:39:38.027077+00:00",
+            "filas": 620247,
+            "estado": "exito",
+            "detalle": null
+          },
+          {
+            "ejecucion": "1cd38ea3-8210-4f46-9d53-e9a3f555fb02",
+            "etapa": "gold",
+            "intento": 1,
+            "inicio": "2026-11-27 00:39:38.060463+00:00",
+            "fin": "2026-11-27 00:39:45.335193+00:00",
+            "filas": 679997,
+            "estado": "exito",
+            "detalle": null
+          },
+          {
+            "ejecucion": "1cd38ea3-8210-4f46-9d53-e9a3f555fb02",
+            "etapa": "calidad",
+            "intento": 1,
+            "inicio": "2026-11-27 00:39:45.339193+00:00",
+            "fin": "2026-11-27 00:39:46.057332+00:00",
+            "filas": 9,
+            "estado": "exito",
+            "detalle": null
+          }
+        ]
+      },
+      "incremental": {
+        "ejecucion": "c877567f-f936-4170-9d5a-3a2c853d9649",
+        "filas_bronze": 2,
+        "pruebas_aprobadas": 9,
+        "rechazos": 3,
+        "etapas": [
+          {
+            "ejecucion": "c877567f-f936-4170-9d5a-3a2c853d9649",
+            "etapa": "bronze",
+            "intento": 1,
+            "inicio": "2026-11-27 00:39:46.434950+00:00",
+            "fin": "2026-11-27 00:39:46.665896+00:00",
+            "filas": 2,
+            "estado": "exito",
+            "detalle": null
+          },
+          {
+            "ejecucion": "c877567f-f936-4170-9d5a-3a2c853d9649",
+            "etapa": "silver",
+            "intento": 1,
+            "inicio": "2026-11-27 00:39:46.666907+00:00",
+            "fin": "2026-11-27 00:40:09.667904+00:00",
+            "filas": 620248,
+            "estado": "exito",
+            "detalle": null
+          },
+          {
+            "ejecucion": "c877567f-f936-4170-9d5a-3a2c853d9649",
+            "etapa": "gold",
+            "intento": 1,
+            "inicio": "2026-11-27 00:40:09.713434+00:00",
+            "fin": "2026-11-27 00:40:23.277704+00:00",
+            "filas": 679998,
+            "estado": "exito",
+            "detalle": null
+          },
+          {
+            "ejecucion": "c877567f-f936-4170-9d5a-3a2c853d9649",
+            "etapa": "calidad",
+            "intento": 1,
+            "inicio": "2026-11-27 00:40:23.281679+00:00",
+            "fin": "2026-11-27 00:40:24.211569+00:00",
+            "filas": 9,
+            "estado": "exito",
+            "detalle": null
+          }
+        ]
+      },
+      "reejecucion": {
+        "ejecucion": "a5df94b1-8e0a-4026-aeaf-bf54fda53cf0",
+        "filas_bronze": 0,
+        "pruebas_aprobadas": 9,
+        "rechazos": 3,
+        "etapas": [
+          {
+            "ejecucion": "a5df94b1-8e0a-4026-aeaf-bf54fda53cf0",
+            "etapa": "bronze",
+            "intento": 1,
+            "inicio": "2026-11-27 00:40:27.273828+00:00",
+            "fin": "2026-11-27 00:40:27.285818+00:00",
+            "filas": 0,
+            "estado": "exito",
+            "detalle": null
+          },
+          {
+            "ejecucion": "a5df94b1-8e0a-4026-aeaf-bf54fda53cf0",
+            "etapa": "silver",
+            "intento": 1,
+            "inicio": "2026-11-27 00:40:27.286802+00:00",
+            "fin": "2026-11-27 00:40:47.948581+00:00",
+            "filas": 620248,
+            "estado": "exito",
+            "detalle": null
+          },
+          {
+            "ejecucion": "a5df94b1-8e0a-4026-aeaf-bf54fda53cf0",
+            "etapa": "gold",
+            "intento": 1,
+            "inicio": "2026-11-27 00:40:48.082462+00:00",
+            "fin": "2026-11-27 00:40:59.219548+00:00",
+            "filas": 679998,
+            "estado": "exito",
+            "detalle": null
+          },
+          {
+            "ejecucion": "a5df94b1-8e0a-4026-aeaf-bf54fda53cf0",
+            "etapa": "calidad",
+            "intento": 1,
+            "inicio": "2026-11-27 00:40:59.224548+00:00",
+            "fin": "2026-11-27 00:41:00.293352+00:00",
+            "filas": 9,
+            "estado": "exito",
+            "detalle": null
+          }
+        ]
+      }
+    },
+    "sha256_gold": {
+      "incremental": "2d73e321387da7297a4819a227e06dd662f3d8979c8d858b42be9fc8c4ac27a4",
+      "reejecucion": "2d73e321387da7297a4819a227e06dd662f3d8979c8d858b42be9fc8c4ac27a4"
+    }
+  },
+  "anomalía_local": {
+    "intentos": [
+      {
+        "ejecucion": "6c7b3b42-793d-403b-8766-213d3b9d2650",
+        "etapa": "bronze",
+        "intento": 1,
+        "inicio": "2026-11-27 00:40:28.440630+00:00",
+        "fin": "2026-11-27 00:40:28.479010+00:00",
+        "filas": null,
+        "estado": "fallo",
+        "detalle": "ConnectionError: Fallo sintético de transporte antes de enviar el mensaje"
+      },
+      {
+        "ejecucion": "6c7b3b42-793d-403b-8766-213d3b9d2650",
+        "etapa": "bronze",
+        "intento": 2,
+        "inicio": "2026-11-27 00:40:29.480530+00:00",
+        "fin": "2026-11-27 00:40:29.493267+00:00",
+        "filas": 30,
+        "estado": "exito",
+        "detalle": null
+      }
+    ],
+    "recepcion_smtp": {
+      "recibido_utc": "2026-11-27T00:40:29.489204+00:00",
+      "asunto": "FinBank anomalia_volumen",
+      "id_mensaje": " <[correo-omitido]>",
+      "cuerpo": {
+        "ejecucion": "6c7b3b42-793d-403b-8766-213d3b9d2650",
+        "tipo": "anomalia_volumen",
+        "dag": "finbank_medallion",
+        "etapa": "bronze",
+        "filas": 30,
+        "promedio": 10.0,
+        "siete_volumenes": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "desviacion_relativa": 2.0
+      }
+    },
+    "inicio_silver": "2026-11-27 00:40:29.495144+00:00",
+    "alerta_al_30_pct_exacto": false
+  },
+  "permisos_locales_tras_repeticiones": [
+    {
+      "rol": "administrador",
+      "identidad": "demo_owner",
+      "propietario_bd": true
+    },
+    {
+      "rol": "finbank_analista",
+      "objeto": "gold.kpis_diarios_cartera",
+      "accion": "SELECT",
+      "resultado": "autorizado",
+      "sqlstate": null,
+      "filas": 69,
+      "fecha": "2026-11-27 00:40:30.327783+00:00"
+    },
+    {
+      "rol": "finbank_analista",
+      "objeto": "bronze.cambios",
+      "accion": "SELECT",
+      "resultado": "denegado",
+      "sqlstate": "42501",
+      "filas": null,
+      "fecha": "2026-11-27 00:40:30.330202+00:00"
+    },
+    {
+      "rol": "finbank_analista",
+      "objeto": "silver.clientes",
+      "accion": "SELECT",
+      "resultado": "denegado",
+      "sqlstate": "42501",
+      "filas": null,
+      "fecha": "2026-11-27 00:40:30.331463+00:00"
+    },
+    {
+      "rol": "finbank_analista",
+      "objeto": "gold.fact_cartera",
+      "accion": "UPDATE",
+      "resultado": "denegado",
+      "sqlstate": "42501",
+      "filas": null,
+      "fecha": "2026-11-27 00:40:30.332725+00:00"
+    },
+    {
+      "rol": "finbank_ingeniero",
+      "objeto": "bronze.cambios",
+      "accion": "SELECT",
+      "resultado": "autorizado",
+      "sqlstate": null,
+      "filas": 8240,
+      "fecha": "2026-11-27 00:40:30.335825+00:00"
+    },
+    {
+      "rol": "finbank_ingeniero",
+      "objeto": "silver.clientes",
+      "accion": "UPDATE",
+      "resultado": "autorizado",
+      "sqlstate": null,
+      "filas": 1,
+      "fecha": "2026-11-27 00:40:30.337635+00:00"
+    },
+    {
+      "rol": "finbank_ingeniero",
+      "objeto": "gold.fact_cartera",
+      "accion": "UPDATE",
+      "resultado": "autorizado",
+      "sqlstate": null,
+      "filas": 1,
+      "fecha": "2026-11-27 00:40:30.339146+00:00"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "method": "SHA-256 on ordered SQL FOR JSON of each complete fact",
+  "equal": true,
+  "afterIncremental": {
+    "profile": "full",
+    "timestampUtc": "2026-11-27T18:30:33.973686-06:00",
+    "facts": {
+      "fact_transacciones": {
+        "rows": 499998,
+        "sha256": "8373962832909FC3D0BAE39CDB20371113901077B472746E498A30FFBFC24788"
+      },
+      "fact_cartera": {
+        "rows": 30000,
+        "sha256": "692CD028D7758181CC3A82E19A516A6B592E4666DFA6A295E400B8D9278CE0D4"
+      },
+      "fact_rentabilidad_cliente": {
+        "rows": 150000,
+        "sha256": "ED85BE7891E2A394F8D0610ED5A6441DE4D4E64CA366D155B99602A4928BEBFC"
+      }
+    }
+  },
+  "afterReplay": {
+    "profile": "full",
+    "timestampUtc": "2026-11-27T18:33:33.556929-06:00",
+    "facts": {
+      "fact_transacciones": {
+        "rows": 499998,
+        "sha256": "8373962832909FC3D0BAE39CDB20371113901077B472746E498A30FFBFC24788"
+      },
+      "fact_cartera": {
+        "rows": 30000,
+        "sha256": "692CD028D7758181CC3A82E19A516A6B592E4666DFA6A295E400B8D9278CE0D4"
+      },
+      "fact_rentabilidad_cliente": {
+        "rows": 150000,
+        "sha256": "ED85BE7891E2A394F8D0610ED5A6441DE4D4E64CA366D155B99602A4928BEBFC"
+      }
+    }
+  }
+}

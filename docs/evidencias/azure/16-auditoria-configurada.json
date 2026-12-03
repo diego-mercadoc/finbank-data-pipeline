@@ -1,0 +1,14 @@
+{
+  "region": "centralus",
+  "workspace": "log-finbank-dev-dmc2026",
+  "workspaceSku": "PerGB2018",
+  "workspaceDailyQuotaGb": 0.1,
+  "factoryDiagnostics": [
+    "PipelineRuns",
+    "ActivityRuns",
+    "TriggerRuns"
+  ],
+  "sqlDatabase": "finbank-origen",
+  "sqlAudit": "Enabled",
+  "vault": "kv-finbank-dev-dmc2026"
+}

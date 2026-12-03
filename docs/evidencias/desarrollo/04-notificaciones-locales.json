@@ -1,0 +1,699 @@
+{
+  "alertas": [
+    {
+      "id": 1,
+      "ejecucion": "6635e560-15cb-4e03-b003-44bb4f119e6d",
+      "tipo": "exito",
+      "fecha": "2026-11-26 23:38:34.446041+00:00",
+      "mensaje": {
+        "dag": "finbank_medallion",
+        "filas": {
+          "gold": 9197,
+          "bronze": 8132,
+          "silver": 8129,
+          "calidad": 9
+        },
+        "rechazos": 3,
+        "segundos": 1.064,
+        "alertas_calidad": 3
+      }
+    },
+    {
+      "id": 2,
+      "ejecucion": "1fe20803-b552-41eb-bb77-999cd4b43b51",
+      "tipo": "exito",
+      "fecha": "2026-11-26 23:38:35.266033+00:00",
+      "mensaje": {
+        "dag": "finbank_medallion",
+        "filas": {
+          "gold": 9198,
+          "bronze": 2,
+          "silver": 8130,
+          "calidad": 9
+        },
+        "rechazos": 3,
+        "segundos": 0.77,
+        "alertas_calidad": 3
+      }
+    },
+    {
+      "id": 3,
+      "ejecucion": "98eb5417-05f6-49e9-acbe-17a6c575fb3d",
+      "tipo": "exito",
+      "fecha": "2026-11-26 23:38:36.058488+00:00",
+      "mensaje": {
+        "dag": "finbank_medallion",
+        "filas": {
+          "gold": 9198,
+          "bronze": 0,
+          "silver": 8130,
+          "calidad": 9
+        },
+        "rechazos": 3,
+        "segundos": 0.728,
+        "alertas_calidad": 3
+      }
+    },
+    {
+      "id": 4,
+      "ejecucion": "dcda6c45-d039-4fbb-bf55-dc33ec3dae3f",
+      "tipo": "exito",
+      "fecha": "2026-11-26 23:38:36.866017+00:00",
+      "mensaje": {
+        "dag": "finbank_medallion",
+        "filas": {
+          "gold": 9198,
+          "bronze": 2,
+          "silver": 8130,
+          "calidad": 9
+        },
+        "rechazos": 4,
+        "segundos": 0.713,
+        "alertas_calidad": 4
+      }
+    },
+    {
+      "id": 5,
+      "ejecucion": "13f7f2b0-5188-42cf-955f-7da350de53e5",
+      "tipo": "fallo",
+      "fecha": "2026-11-26 23:38:39.965933+00:00",
+      "mensaje": {
+        "dag": "finbank_medallion",
+        "hora": "2026-11-26T23:38:39.957285+00:00",
+        "error": "RuntimeError: Fallo sintético solicitado para validar la notificación",
+        "etapa": "silver",
+        "intento": 3
+      }
+    },
+    {
+      "id": 6,
+      "ejecucion": "e485a196-997f-4585-9af2-8b390480e2b0",
+      "tipo": "exito",
+      "fecha": "2026-11-26 23:38:40.741440+00:00",
+      "mensaje": {
+        "dag": "finbank_medallion",
+        "filas": {
+          "gold": 9208,
+          "bronze": 10,
+          "silver": 8140,
+          "calidad": 9
+        },
+        "rechazos": 4,
+        "segundos": 0.745,
+        "alertas_calidad": 4
+      }
+    },
+    {
+      "id": 7,
+      "ejecucion": "94ecbe1c-2ab5-498e-b666-7ca7b681a52e",
+      "tipo": "exito",
+      "fecha": "2026-11-26 23:38:41.540710+00:00",
+      "mensaje": {
+        "dag": "finbank_medallion",
+        "filas": {
+          "gold": 9218,
+          "bronze": 10,
+          "silver": 8150,
+          "calidad": 9
+        },
+        "rechazos": 4,
+        "segundos": 0.788,
+        "alertas_calidad": 4
+      }
+    },
+    {
+      "id": 8,
+      "ejecucion": "12592594-4808-488d-ae7a-44454a555172",
+      "tipo": "exito",
+      "fecha": "2026-11-26 23:38:42.462302+00:00",
+      "mensaje": {
+        "dag": "finbank_medallion",
+        "filas": {
+          "gold": 9228,
+          "bronze": 10,
+          "silver": 8160,
+          "calidad": 9
+        },
+        "rechazos": 4,
+        "segundos": 0.888,
+        "alertas_calidad": 4
+      }
+    },
+    {
+      "id": 9,
+      "ejecucion": "b375c384-3ed4-4432-8950-c61734e1b5a9",
+      "tipo": "anomalia_volumen",
+      "fecha": "2026-11-26 23:38:42.573500+00:00",
+      "mensaje": {
+        "dag": "finbank_medallion",
+        "etapa": "bronze",
+        "filas": 10,
+        "promedio": 1166.5714285714287,
+        "siete_volumenes": [
+          10,
+          10,
+          10,
+          2,
+          0,
+          2,
+          8132
+        ],
+        "desviacion_relativa": 0.9914278716629928
+      }
+    },
+    {
+      "id": 10,
+      "ejecucion": "b375c384-3ed4-4432-8950-c61734e1b5a9",
+      "tipo": "exito",
+      "fecha": "2026-11-26 23:38:43.268071+00:00",
+      "mensaje": {
+        "dag": "finbank_medallion",
+        "filas": {
+          "gold": 9238,
+          "bronze": 10,
+          "silver": 8170,
+          "calidad": 9
+        },
+        "rechazos": 4,
+        "segundos": 0.792,
+        "alertas_calidad": 4
+      }
+    },
+    {
+      "id": 11,
+      "ejecucion": "0be52a5f-beef-435e-8bc3-4fe9b7fb9563",
+      "tipo": "anomalia_volumen",
+      "fecha": "2026-11-26 23:38:43.465723+00:00",
+      "mensaje": {
+        "dag": "finbank_medallion",
+        "etapa": "bronze",
+        "filas": 10,
+        "promedio": 6.285714285714286,
+        "siete_volumenes": [
+          10,
+          10,
+          10,
+          10,
+          2,
+          0,
+          2
+        ],
+        "desviacion_relativa": 0.5909090909090909
+      }
+    },
+    {
+      "id": 12,
+      "ejecucion": "0be52a5f-beef-435e-8bc3-4fe9b7fb9563",
+      "tipo": "exito",
+      "fecha": "2026-11-26 23:38:43.974574+00:00",
+      "mensaje": {
+        "dag": "finbank_medallion",
+        "filas": {
+          "gold": 9248,
+          "bronze": 10,
+          "silver": 8180,
+          "calidad": 9
+        },
+        "rechazos": 4,
+        "segundos": 0.677,
+        "alertas_calidad": 4
+      }
+    },
+    {
+      "id": 13,
+      "ejecucion": "213740bb-3da8-4c30-87be-fb37e6b993a0",
+      "tipo": "anomalia_volumen",
+      "fecha": "2026-11-26 23:38:44.039581+00:00",
+      "mensaje": {
+        "dag": "finbank_medallion",
+        "etapa": "bronze",
+        "filas": 10,
+        "promedio": 7.428571428571429,
+        "siete_volumenes": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          2,
+          0
+        ],
+        "desviacion_relativa": 0.3461538461538461
+      }
+    },
+    {
+      "id": 14,
+      "ejecucion": "213740bb-3da8-4c30-87be-fb37e6b993a0",
+      "tipo": "exito",
+      "fecha": "2026-11-26 23:38:44.420699+00:00",
+      "mensaje": {
+        "dag": "finbank_medallion",
+        "filas": {
+          "gold": 9258,
+          "bronze": 10,
+          "silver": 8190,
+          "calidad": 9
+        },
+        "rechazos": 4,
+        "segundos": 0.438,
+        "alertas_calidad": 4
+      }
+    },
+    {
+      "id": 15,
+      "ejecucion": "1966037a-5a91-42ef-8131-13fac7ba836d",
+      "tipo": "exito",
+      "fecha": "2026-11-26 23:38:44.961050+00:00",
+      "mensaje": {
+        "dag": "finbank_medallion",
+        "filas": {
+          "gold": 9268,
+          "bronze": 10,
+          "silver": 8200,
+          "calidad": 9
+        },
+        "rechazos": 4,
+        "segundos": 0.502,
+        "alertas_calidad": 4
+      }
+    },
+    {
+      "id": 16,
+      "ejecucion": "2d26f0d4-04e2-4c9c-87e6-0c0917f07191",
+      "tipo": "anomalia_volumen",
+      "fecha": "2026-11-26 23:38:45.216649+00:00",
+      "mensaje": {
+        "dag": "finbank_medallion",
+        "etapa": "bronze",
+        "filas": 30,
+        "promedio": 10.0,
+        "siete_volumenes": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "desviacion_relativa": 2.0
+      }
+    },
+    {
+      "id": 17,
+      "ejecucion": "2d26f0d4-04e2-4c9c-87e6-0c0917f07191",
+      "tipo": "exito",
+      "fecha": "2026-11-26 23:38:45.966411+00:00",
+      "mensaje": {
+        "dag": "finbank_medallion",
+        "filas": {
+          "gold": 9298,
+          "bronze": 30,
+          "silver": 8230,
+          "calidad": 9
+        },
+        "rechazos": 4,
+        "segundos": 0.96,
+        "alertas_calidad": 4
+      }
+    }
+  ],
+  "intentos_fallo": [
+    {
+      "ejecucion": "13f7f2b0-5188-42cf-955f-7da350de53e5",
+      "etapa": "bronze",
+      "intento": 1,
+      "inicio": "2026-11-26 23:38:36.943996+00:00",
+      "fin": "2026-11-26 23:38:36.948993+00:00",
+      "filas": 0,
+      "estado": "exito",
+      "detalle": null
+    },
+    {
+      "ejecucion": "13f7f2b0-5188-42cf-955f-7da350de53e5",
+      "etapa": "silver",
+      "intento": 1,
+      "inicio": "2026-11-26 23:38:36.950993+00:00",
+      "fin": "2026-11-26 23:38:36.951996+00:00",
+      "filas": null,
+      "estado": "fallo",
+      "detalle": "RuntimeError: Fallo sintético solicitado para validar la notificación"
+    },
+    {
+      "ejecucion": "13f7f2b0-5188-42cf-955f-7da350de53e5",
+      "etapa": "silver",
+      "intento": 2,
+      "inicio": "2026-11-26 23:38:37.953463+00:00",
+      "fin": "2026-11-26 23:38:37.953463+00:00",
+      "filas": null,
+      "estado": "fallo",
+      "detalle": "RuntimeError: Fallo sintético solicitado para validar la notificación"
+    },
+    {
+      "ejecucion": "13f7f2b0-5188-42cf-955f-7da350de53e5",
+      "etapa": "silver",
+      "intento": 3,
+      "inicio": "2026-11-26 23:38:39.956165+00:00",
+      "fin": "2026-11-26 23:38:39.956165+00:00",
+      "filas": null,
+      "estado": "fallo",
+      "detalle": "RuntimeError: Fallo sintético solicitado para validar la notificación"
+    }
+  ],
+  "recibidos_smtp_local": [
+    {
+      "recibido_utc": "2026-11-26T23:38:34.443742+00:00",
+      "asunto": "FinBank exito",
+      "id_mensaje": "<[correo-omitido]>",
+      "cuerpo": {
+        "ejecucion": "6635e560-15cb-4e03-b003-44bb4f119e6d",
+        "tipo": "exito",
+        "dag": "finbank_medallion",
+        "filas": {
+          "bronze": 8132,
+          "silver": 8129,
+          "gold": 9197,
+          "calidad": 9
+        },
+        "rechazos": 3,
+        "alertas_calidad": 3,
+        "segundos": 1.064
+      }
+    },
+    {
+      "recibido_utc": "2026-11-26T23:38:35.264592+00:00",
+      "asunto": "FinBank exito",
+      "id_mensaje": "<[correo-omitido]>",
+      "cuerpo": {
+        "ejecucion": "1fe20803-b552-41eb-bb77-999cd4b43b51",
+        "tipo": "exito",
+        "dag": "finbank_medallion",
+        "filas": {
+          "bronze": 2,
+          "silver": 8130,
+          "gold": 9198,
+          "calidad": 9
+        },
+        "rechazos": 3,
+        "alertas_calidad": 3,
+        "segundos": 0.77
+      }
+    },
+    {
+      "recibido_utc": "2026-11-26T23:38:36.056843+00:00",
+      "asunto": "FinBank exito",
+      "id_mensaje": "<[correo-omitido]>",
+      "cuerpo": {
+        "ejecucion": "98eb5417-05f6-49e9-acbe-17a6c575fb3d",
+        "tipo": "exito",
+        "dag": "finbank_medallion",
+        "filas": {
+          "bronze": 0,
+          "silver": 8130,
+          "gold": 9198,
+          "calidad": 9
+        },
+        "rechazos": 3,
+        "alertas_calidad": 3,
+        "segundos": 0.728
+      }
+    },
+    {
+      "recibido_utc": "2026-11-26T23:38:36.864045+00:00",
+      "asunto": "FinBank exito",
+      "id_mensaje": "<[correo-omitido]>",
+      "cuerpo": {
+        "ejecucion": "dcda6c45-d039-4fbb-bf55-dc33ec3dae3f",
+        "tipo": "exito",
+        "dag": "finbank_medallion",
+        "filas": {
+          "bronze": 2,
+          "silver": 8130,
+          "gold": 9198,
+          "calidad": 9
+        },
+        "rechazos": 4,
+        "alertas_calidad": 4,
+        "segundos": 0.713
+      }
+    },
+    {
+      "recibido_utc": "2026-11-26T23:38:39.963170+00:00",
+      "asunto": "FinBank fallo",
+      "id_mensaje": "<[correo-omitido]>",
+      "cuerpo": {
+        "ejecucion": "13f7f2b0-5188-42cf-955f-7da350de53e5",
+        "tipo": "fallo",
+        "dag": "finbank_medallion",
+        "etapa": "silver",
+        "hora": "2026-11-26T23:38:39.957285+00:00",
+        "intento": 3,
+        "error": "RuntimeError: Fallo sintético solicitado para validar la notificación"
+      }
+    },
+    {
+      "recibido_utc": "2026-11-26T23:38:40.739422+00:00",
+      "asunto": "FinBank exito",
+      "id_mensaje": "<[correo-omitido]>",
+      "cuerpo": {
+        "ejecucion": "e485a196-997f-4585-9af2-8b390480e2b0",
+        "tipo": "exito",
+        "dag": "finbank_medallion",
+        "filas": {
+          "bronze": 10,
+          "silver": 8140,
+          "gold": 9208,
+          "calidad": 9
+        },
+        "rechazos": 4,
+        "alertas_calidad": 4,
+        "segundos": 0.745
+      }
+    },
+    {
+      "recibido_utc": "2026-11-26T23:38:41.539293+00:00",
+      "asunto": "FinBank exito",
+      "id_mensaje": "<[correo-omitido]>",
+      "cuerpo": {
+        "ejecucion": "94ecbe1c-2ab5-498e-b666-7ca7b681a52e",
+        "tipo": "exito",
+        "dag": "finbank_medallion",
+        "filas": {
+          "bronze": 10,
+          "silver": 8150,
+          "gold": 9218,
+          "calidad": 9
+        },
+        "rechazos": 4,
+        "alertas_calidad": 4,
+        "segundos": 0.788
+      }
+    },
+    {
+      "recibido_utc": "2026-11-26T23:38:42.459811+00:00",
+      "asunto": "FinBank exito",
+      "id_mensaje": "<[correo-omitido]>",
+      "cuerpo": {
+        "ejecucion": "12592594-4808-488d-ae7a-44454a555172",
+        "tipo": "exito",
+        "dag": "finbank_medallion",
+        "filas": {
+          "bronze": 10,
+          "silver": 8160,
+          "gold": 9228,
+          "calidad": 9
+        },
+        "rechazos": 4,
+        "alertas_calidad": 4,
+        "segundos": 0.888
+      }
+    },
+    {
+      "recibido_utc": "2026-11-26T23:38:42.571351+00:00",
+      "asunto": "FinBank anomalia_volumen",
+      "id_mensaje": " <[correo-omitido]>",
+      "cuerpo": {
+        "ejecucion": "b375c384-3ed4-4432-8950-c61734e1b5a9",
+        "tipo": "anomalia_volumen",
+        "dag": "finbank_medallion",
+        "etapa": "bronze",
+        "filas": 10,
+        "siete_volumenes": [
+          10,
+          10,
+          10,
+          2,
+          0,
+          2,
+          8132
+        ],
+        "promedio": 1166.5714285714287,
+        "desviacion_relativa": 0.9914278716629928
+      }
+    },
+    {
+      "recibido_utc": "2026-11-26T23:38:43.265276+00:00",
+      "asunto": "FinBank exito",
+      "id_mensaje": "<[correo-omitido]>",
+      "cuerpo": {
+        "ejecucion": "b375c384-3ed4-4432-8950-c61734e1b5a9",
+        "tipo": "exito",
+        "dag": "finbank_medallion",
+        "filas": {
+          "bronze": 10,
+          "silver": 8170,
+          "gold": 9238,
+          "calidad": 9
+        },
+        "rechazos": 4,
+        "alertas_calidad": 4,
+        "segundos": 0.792
+      }
+    },
+    {
+      "recibido_utc": "2026-11-26T23:38:43.462089+00:00",
+      "asunto": "FinBank anomalia_volumen",
+      "id_mensaje": " <[correo-omitido]>",
+      "cuerpo": {
+        "ejecucion": "0be52a5f-beef-435e-8bc3-4fe9b7fb9563",
+        "tipo": "anomalia_volumen",
+        "dag": "finbank_medallion",
+        "etapa": "bronze",
+        "filas": 10,
+        "siete_volumenes": [
+          10,
+          10,
+          10,
+          10,
+          2,
+          0,
+          2
+        ],
+        "promedio": 6.285714285714286,
+        "desviacion_relativa": 0.5909090909090909
+      }
+    },
+    {
+      "recibido_utc": "2026-11-26T23:38:43.972809+00:00",
+      "asunto": "FinBank exito",
+      "id_mensaje": "<[correo-omitido]>",
+      "cuerpo": {
+        "ejecucion": "0be52a5f-beef-435e-8bc3-4fe9b7fb9563",
+        "tipo": "exito",
+        "dag": "finbank_medallion",
+        "filas": {
+          "bronze": 10,
+          "silver": 8180,
+          "gold": 9248,
+          "calidad": 9
+        },
+        "rechazos": 4,
+        "alertas_calidad": 4,
+        "segundos": 0.677
+      }
+    },
+    {
+      "recibido_utc": "2026-11-26T23:38:44.038332+00:00",
+      "asunto": "FinBank anomalia_volumen",
+      "id_mensaje": " <[correo-omitido]>",
+      "cuerpo": {
+        "ejecucion": "213740bb-3da8-4c30-87be-fb37e6b993a0",
+        "tipo": "anomalia_volumen",
+        "dag": "finbank_medallion",
+        "etapa": "bronze",
+        "filas": 10,
+        "siete_volumenes": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          2,
+          0
+        ],
+        "promedio": 7.428571428571429,
+        "desviacion_relativa": 0.3461538461538461
+      }
+    },
+    {
+      "recibido_utc": "2026-11-26T23:38:44.418734+00:00",
+      "asunto": "FinBank exito",
+      "id_mensaje": "<[correo-omitido]>",
+      "cuerpo": {
+        "ejecucion": "213740bb-3da8-4c30-87be-fb37e6b993a0",
+        "tipo": "exito",
+        "dag": "finbank_medallion",
+        "filas": {
+          "bronze": 10,
+          "silver": 8190,
+          "gold": 9258,
+          "calidad": 9
+        },
+        "rechazos": 4,
+        "alertas_calidad": 4,
+        "segundos": 0.438
+      }
+    },
+    {
+      "recibido_utc": "2026-11-26T23:38:44.954799+00:00",
+      "asunto": "FinBank exito",
+      "id_mensaje": "<[correo-omitido]>",
+      "cuerpo": {
+        "ejecucion": "1966037a-5a91-42ef-8131-13fac7ba836d",
+        "tipo": "exito",
+        "dag": "finbank_medallion",
+        "filas": {
+          "bronze": 10,
+          "silver": 8200,
+          "gold": 9268,
+          "calidad": 9
+        },
+        "rechazos": 4,
+        "alertas_calidad": 4,
+        "segundos": 0.502
+      }
+    },
+    {
+      "recibido_utc": "2026-11-26T23:38:45.208875+00:00",
+      "asunto": "FinBank anomalia_volumen",
+      "id_mensaje": " <[correo-omitido]>",
+      "cuerpo": {
+        "ejecucion": "2d26f0d4-04e2-4c9c-87e6-0c0917f07191",
+        "tipo": "anomalia_volumen",
+        "dag": "finbank_medallion",
+        "etapa": "bronze",
+        "filas": 30,
+        "siete_volumenes": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "promedio": 10.0,
+        "desviacion_relativa": 2.0
+      }
+    },
+    {
+      "recibido_utc": "2026-11-26T23:38:45.965273+00:00",
+      "asunto": "FinBank exito",
+      "id_mensaje": "<[correo-omitido]>",
+      "cuerpo": {
+        "ejecucion": "2d26f0d4-04e2-4c9c-87e6-0c0917f07191",
+        "tipo": "exito",
+        "dag": "finbank_medallion",
+        "filas": {
+          "bronze": 30,
+          "silver": 8230,
+          "gold": 9298,
+          "calidad": 9
+        },
+        "rechazos": 4,
+        "alertas_calidad": 4,
+        "segundos": 0.96
+      }
+    }
+  ]
+}

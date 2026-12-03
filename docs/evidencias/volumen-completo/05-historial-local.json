@@ -1,0 +1,122 @@
+[
+  {
+    "ejecucion": "c1e7b34c-b392-45d7-bbb1-07d705491b23",
+    "etapa": "bronze",
+    "intento": 1,
+    "inicio": "2026-11-26 23:39:07.878426+00:00",
+    "fin": "2026-11-26 23:39:21.795329+00:00",
+    "filas": 620250,
+    "estado": "exito",
+    "detalle": null
+  },
+  {
+    "ejecucion": "c1e7b34c-b392-45d7-bbb1-07d705491b23",
+    "etapa": "silver",
+    "intento": 1,
+    "inicio": "2026-11-26 23:39:21.797390+00:00",
+    "fin": "2026-11-26 23:39:41.580912+00:00",
+    "filas": 620247,
+    "estado": "exito",
+    "detalle": null
+  },
+  {
+    "ejecucion": "c1e7b34c-b392-45d7-bbb1-07d705491b23",
+    "etapa": "gold",
+    "intento": 1,
+    "inicio": "2026-11-26 23:39:41.582912+00:00",
+    "fin": "2026-11-26 23:39:50.561214+00:00",
+    "filas": 679997,
+    "estado": "exito",
+    "detalle": null
+  },
+  {
+    "ejecucion": "c1e7b34c-b392-45d7-bbb1-07d705491b23",
+    "etapa": "calidad",
+    "intento": 1,
+    "inicio": "2026-11-26 23:39:50.565220+00:00",
+    "fin": "2026-11-26 23:39:51.338077+00:00",
+    "filas": 9,
+    "estado": "exito",
+    "detalle": null
+  },
+  {
+    "ejecucion": "2b056b2d-40e1-4a6a-983d-76dc5e116c61",
+    "etapa": "bronze",
+    "intento": 1,
+    "inicio": "2026-11-26 23:39:51.684056+00:00",
+    "fin": "2026-11-26 23:39:52.160242+00:00",
+    "filas": 2,
+    "estado": "exito",
+    "detalle": null
+  },
+  {
+    "ejecucion": "2b056b2d-40e1-4a6a-983d-76dc5e116c61",
+    "etapa": "silver",
+    "intento": 1,
+    "inicio": "2026-11-26 23:39:52.165240+00:00",
+    "fin": "2026-11-26 23:40:11.216201+00:00",
+    "filas": 620248,
+    "estado": "exito",
+    "detalle": null
+  },
+  {
+    "ejecucion": "2b056b2d-40e1-4a6a-983d-76dc5e116c61",
+    "etapa": "gold",
+    "intento": 1,
+    "inicio": "2026-11-26 23:40:11.218309+00:00",
+    "fin": "2026-11-26 23:40:20.268377+00:00",
+    "filas": 679998,
+    "estado": "exito",
+    "detalle": null
+  },
+  {
+    "ejecucion": "2b056b2d-40e1-4a6a-983d-76dc5e116c61",
+    "etapa": "calidad",
+    "intento": 1,
+    "inicio": "2026-11-26 23:40:20.276378+00:00",
+    "fin": "2026-11-26 23:40:21.155007+00:00",
+    "filas": 9,
+    "estado": "exito",
+    "detalle": null
+  },
+  {
+    "ejecucion": "7ca77e8f-8487-4df6-b1cf-a5ebfd1f0217",
+    "etapa": "bronze",
+    "intento": 1,
+    "inicio": "2026-11-26 23:40:25.430775+00:00",
+    "fin": "2026-11-26 23:40:25.447287+00:00",
+    "filas": 0,
+    "estado": "exito",
+    "detalle": null
+  },
+  {
+    "ejecucion": "7ca77e8f-8487-4df6-b1cf-a5ebfd1f0217",
+    "etapa": "silver",
+    "intento": 1,
+    "inicio": "2026-11-26 23:40:25.453330+00:00",
+    "fin": "2026-11-26 23:40:49.939458+00:00",
+    "filas": 620248,
+    "estado": "exito",
+    "detalle": null
+  },
+  {
+    "ejecucion": "7ca77e8f-8487-4df6-b1cf-a5ebfd1f0217",
+    "etapa": "gold",
+    "intento": 1,
+    "inicio": "2026-11-26 23:40:49.940458+00:00",
+    "fin": "2026-11-26 23:41:00.726577+00:00",
+    "filas": 679998,
+    "estado": "exito",
+    "detalle": null
+  },
+  {
+    "ejecucion": "7ca77e8f-8487-4df6-b1cf-a5ebfd1f0217",
+    "etapa": "calidad",
+    "intento": 1,
+    "inicio": "2026-11-26 23:41:00.731555+00:00",
+    "fin": "2026-11-26 23:41:01.394971+00:00",
+    "filas": 9,
+    "estado": "exito",
+    "detalle": null
+  }
+]

@@ -1,0 +1,964 @@
+{
+  "perfil": "dev",
+  "entorno": "PostgreSQL local",
+  "escenarios": {
+    "inicial": {
+      "ejecucion": "6635e560-15cb-4e03-b003-44bb4f119e6d",
+      "traza": {
+        "origen_oblig_1": [
+          {
+            "id_oblig": 1,
+            "id_cli": 1,
+            "cod_prod": 1,
+            "dias_mora_act": 44,
+            "sdo_capital": "3200000.00"
+          }
+        ],
+        "bronze_oblig_1": [
+          {
+            "revision": 6683,
+            "operacion": "INSERT",
+            "dias_mora": "44",
+            "saldo": "3200000.00"
+          }
+        ],
+        "silver_oblig_1": [
+          {
+            "id_oblig": 1,
+            "dias_mora_act": 44,
+            "sdo_capital": "3200000.00"
+          }
+        ],
+        "gold_oblig_1": [
+          {
+            "fecha": "2026-11-20",
+            "id_oblig": 1,
+            "id_cli": 1,
+            "cod_prod": 1,
+            "segmento": "Básico",
+            "ciudad": "CTG",
+            "dias_mora": 44,
+            "bucket_mora": "Rango 2",
+            "clasificacion": "C",
+            "saldo_cop": "3200000.00",
+            "provision_cop": "640000.00",
+            "activa": true
+          }
+        ],
+        "gold_kpi_oblig_1": [
+          {
+            "fecha": "2026-11-20",
+            "cod_prod": 1,
+            "segmento": "Básico",
+            "ciudad": "CTG",
+            "obligaciones_activas": 6,
+            "cartera_cop": "17074760.00",
+            "cartera_mora_cop": "15390867.00",
+            "tasa_mora_pct": "90.14",
+            "clientes_mora": 3
+          }
+        ],
+        "gold_movs": [
+          {
+            "id_mov": 9,
+            "monto_cop": "9500000.00",
+            "monto_usd": "2375.00",
+            "media_30d": "61615.090909090909",
+            "sigma_30d": "44733.15573588",
+            "ind_sospechoso": true,
+            "horario_habil": false,
+            "frecuencia_diaria": 1,
+            "canal_n_30d": 1
+          }
+        ],
+        "gold_cltv_cliente_1": [
+          {
+            "periodo": "2026-11-01",
+            "id_cli": 1,
+            "intereses_cop": "49651.00",
+            "comisiones_cop": "3900.00",
+            "incentivos_cop": "0",
+            "ingreso_total_cop": "53551.00",
+            "ingreso_neto_cop": "53551.00",
+            "cltv_12m_cop": "592863.00"
+          }
+        ]
+      },
+      "ingesta": {
+        "lote": "6635e560-15cb-4e03-b003-44bb4f119e6d",
+        "iniciado": "2026-11-26 23:38:33.364965+00:00",
+        "cursor_anterior": 0,
+        "cursor_final": 8132,
+        "filas": 8132,
+        "bytes": 214463,
+        "segundos": 0.25
+      },
+      "etapas": [
+        {
+          "ejecucion": "6635e560-15cb-4e03-b003-44bb4f119e6d",
+          "etapa": "bronze",
+          "intento": 1,
+          "inicio": "2026-11-26 23:38:33.459057+00:00",
+          "fin": "2026-11-26 23:38:33.719545+00:00",
+          "filas": 8132,
+          "estado": "exito",
+          "detalle": null
+        },
+        {
+          "ejecucion": "6635e560-15cb-4e03-b003-44bb4f119e6d",
+          "etapa": "silver",
+          "intento": 1,
+          "inicio": "2026-11-26 23:38:33.722463+00:00",
+          "fin": "2026-11-26 23:38:34.110138+00:00",
+          "filas": 8129,
+          "estado": "exito",
+          "detalle": null
+        },
+        {
+          "ejecucion": "6635e560-15cb-4e03-b003-44bb4f119e6d",
+          "etapa": "gold",
+          "intento": 1,
+          "inicio": "2026-11-26 23:38:34.111141+00:00",
+          "fin": "2026-11-26 23:38:34.393218+00:00",
+          "filas": 9197,
+          "estado": "exito",
+          "detalle": null
+        },
+        {
+          "ejecucion": "6635e560-15cb-4e03-b003-44bb4f119e6d",
+          "etapa": "calidad",
+          "intento": 1,
+          "inicio": "2026-11-26 23:38:34.398218+00:00",
+          "fin": "2026-11-26 23:38:34.428223+00:00",
+          "filas": 9,
+          "estado": "exito",
+          "detalle": null
+        }
+      ],
+      "pruebas": [
+        {
+          "ejecucion": "6635e560-15cb-4e03-b003-44bb4f119e6d",
+          "prueba": "cltv_cliente_1_concilia_doceanual",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        },
+        {
+          "ejecucion": "6635e560-15cb-4e03-b003-44bb4f119e6d",
+          "prueba": "cuarentena_casos_semilla",
+          "observado": "observado=3, esperado=3",
+          "exito": true
+        },
+        {
+          "ejecucion": "6635e560-15cb-4e03-b003-44bb4f119e6d",
+          "prueba": "fraude_caso_semilla",
+          "observado": "observado=1, esperado=1",
+          "exito": true
+        },
+        {
+          "ejecucion": "6635e560-15cb-4e03-b003-44bb4f119e6d",
+          "prueba": "gold_sin_pii_directa",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        },
+        {
+          "ejecucion": "6635e560-15cb-4e03-b003-44bb4f119e6d",
+          "prueba": "montos_positivos",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        },
+        {
+          "ejecucion": "6635e560-15cb-4e03-b003-44bb4f119e6d",
+          "prueba": "mora_rango",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        },
+        {
+          "ejecucion": "6635e560-15cb-4e03-b003-44bb4f119e6d",
+          "prueba": "movimientos_referencias_validas",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        },
+        {
+          "ejecucion": "6635e560-15cb-4e03-b003-44bb4f119e6d",
+          "prueba": "movimientos_unicos",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        },
+        {
+          "ejecucion": "6635e560-15cb-4e03-b003-44bb4f119e6d",
+          "prueba": "obligaciones_unicas_por_fecha",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        }
+      ],
+      "rechazos": [
+        {
+          "tabla": "TB_MOV_FINANCIEROS",
+          "clave": 10,
+          "motivo": "fecha_fuera_de_rango"
+        },
+        {
+          "tabla": "TB_MOV_FINANCIEROS",
+          "clave": 11,
+          "motivo": "monto_no_positivo"
+        },
+        {
+          "tabla": "TB_MOV_FINANCIEROS",
+          "clave": 12,
+          "motivo": "canal_desconocido"
+        }
+      ],
+      "parquet": {
+        "anio=2026/mes=11/dia=26/lote=6635e560-15cb-4e03-b003-44bb4f119e6d/TB_CLIENTES_CORE.parquet": {
+          "ruta": "anio=2026/mes=11/dia=26/lote=6635e560-15cb-4e03-b003-44bb4f119e6d/TB_CLIENTES_CORE.parquet",
+          "filas": 150,
+          "bytes": 11958,
+          "sha256": "c43763997691f8f159d6c63d9028325680c310b3f3bbd7fb1ad9a26e57b828ca",
+          "esquema": "id_cli: int32\nnomb_cli: string\napell_cli: string\ntip_doc: string\nnum_doc: string\nfec_nac: date32[day]\nfec_alta: date32[day]\ncod_segmento: string\nscore_buro: int32\nciudad_res: string\ndepto_res: string\nestado_cli: string\ncanal_adquis: string\ningestado_en: timestamp[us, tz=UTC]\nsistema_origen: string\nlote: string"
+        },
+        "anio=2026/mes=11/dia=26/lote=6635e560-15cb-4e03-b003-44bb4f119e6d/TB_COMISIONES_LOG.parquet": {
+          "ruta": "anio=2026/mes=11/dia=26/lote=6635e560-15cb-4e03-b003-44bb4f119e6d/TB_COMISIONES_LOG.parquet",
+          "filas": 1000,
+          "bytes": 15028,
+          "sha256": "b705473a1e5f32dee513c3b2c25294a31c5453c72a2f965b2c60ad316a2314a7",
+          "esquema": "id_comision: int32\nid_cli: int32\ncod_prod: int32\nfec_cobro: date32[day]\nvr_comision: decimal128(16, 2)\ntip_comision: string\nestado_cobro: string\ningestado_en: timestamp[us, tz=UTC]\nsistema_origen: string\nlote: string"
+        },
+        "anio=2026/mes=11/dia=26/lote=6635e560-15cb-4e03-b003-44bb4f119e6d/TB_MOV_FINANCIEROS.parquet": {
+          "ruta": "anio=2026/mes=11/dia=26/lote=6635e560-15cb-4e03-b003-44bb4f119e6d/TB_MOV_FINANCIEROS.parquet",
+          "filas": 6500,
+          "bytes": 150241,
+          "sha256": "06e2ecc20e99205dacf3f79e5b3def420c172dea0f21f69bead41afcdec7decc",
+          "esquema": "id_mov: int64\nid_cli: int32\ncod_prod: int32\nnum_cuenta: string\nfec_mov: date32[day]\nhra_mov: time64[us]\nvr_mov: decimal128(16, 2)\ntip_mov: string\ncod_canal: string\ncod_ciudad: string\ncod_estado_mov: string\nid_dispositivo: string\ningestado_en: timestamp[us, tz=UTC]\nsistema_origen: string\nlote: string"
+        },
+        "anio=2026/mes=11/dia=26/lote=6635e560-15cb-4e03-b003-44bb4f119e6d/TB_OBLIGACIONES.parquet": {
+          "ruta": "anio=2026/mes=11/dia=26/lote=6635e560-15cb-4e03-b003-44bb4f119e6d/TB_OBLIGACIONES.parquet",
+          "filas": 450,
+          "bytes": 27804,
+          "sha256": "9303c645327a1858be37e432a0d46ef58d562013b31297dc70b44211a6d3c4fb",
+          "esquema": "id_oblig: int32\nid_cli: int32\ncod_prod: int32\nvr_aprobado: decimal128(16, 2)\nvr_desembolsado: decimal128(16, 2)\nsdo_capital: decimal128(16, 2)\nvr_cuota: decimal128(16, 2)\nfec_desembolso: date32[day]\nfec_venc: date32[day]\ndias_mora_act: int32\nnum_cuotas_pend: int32\ncalif_riesgo: string\ningestado_en: timestamp[us, tz=UTC]\nsistema_origen: string\nlote: string"
+        },
+        "anio=2026/mes=11/dia=26/lote=6635e560-15cb-4e03-b003-44bb4f119e6d/TB_PRODUCTOS_CAT.parquet": {
+          "ruta": "anio=2026/mes=11/dia=26/lote=6635e560-15cb-4e03-b003-44bb4f119e6d/TB_PRODUCTOS_CAT.parquet",
+          "filas": 12,
+          "bytes": 4729,
+          "sha256": "562aa5a99251e3206d7f0a59d86448b090964ac6a6a1d27a4774e0ec40185c10",
+          "esquema": "cod_prod: int32\ndesc_prod: string\ntip_prod: string\ntasa_ea: decimal128(8, 4)\nplazo_max_meses: int32\ncuota_min: decimal128(16, 2)\ncomision_admin: decimal128(16, 2)\nestado_prod: string\ningestado_en: timestamp[us, tz=UTC]\nsistema_origen: string\nlote: string"
+        },
+        "anio=2026/mes=11/dia=26/lote=6635e560-15cb-4e03-b003-44bb4f119e6d/TB_SUCURSALES_RED.parquet": {
+          "ruta": "anio=2026/mes=11/dia=26/lote=6635e560-15cb-4e03-b003-44bb4f119e6d/TB_SUCURSALES_RED.parquet",
+          "filas": 20,
+          "bytes": 4703,
+          "sha256": "474c46b947942922828e4941373322a5208a5170f5798c052b5cb2c5d4ec4b28",
+          "esquema": "cod_suc: int32\nnom_suc: string\ntip_punto: string\nciudad: string\ndepto: string\nlatitud: decimal128(9, 6)\nlongitud: decimal128(9, 6)\nactivo: bool\ningestado_en: timestamp[us, tz=UTC]\nsistema_origen: string\nlote: string"
+        }
+      }
+    },
+    "incremental": {
+      "ejecucion": "1fe20803-b552-41eb-bb77-999cd4b43b51",
+      "traza": {
+        "origen_oblig_1": [
+          {
+            "id_oblig": 1,
+            "id_cli": 1,
+            "cod_prod": 1,
+            "dias_mora_act": 75,
+            "sdo_capital": "3100000.00"
+          }
+        ],
+        "bronze_oblig_1": [
+          {
+            "revision": 6683,
+            "operacion": "INSERT",
+            "dias_mora": "44",
+            "saldo": "3200000.00"
+          },
+          {
+            "revision": 8133,
+            "operacion": "UPDATE",
+            "dias_mora": "75",
+            "saldo": "3100000.00"
+          }
+        ],
+        "silver_oblig_1": [
+          {
+            "id_oblig": 1,
+            "dias_mora_act": 75,
+            "sdo_capital": "3100000.00"
+          }
+        ],
+        "gold_oblig_1": [
+          {
+            "fecha": "2026-11-20",
+            "id_oblig": 1,
+            "id_cli": 1,
+            "cod_prod": 1,
+            "segmento": "Básico",
+            "ciudad": "CTG",
+            "dias_mora": 75,
+            "bucket_mora": "Rango 3",
+            "clasificacion": "D",
+            "saldo_cop": "3100000.00",
+            "provision_cop": "1550000.00",
+            "activa": true
+          }
+        ],
+        "gold_kpi_oblig_1": [
+          {
+            "fecha": "2026-11-20",
+            "cod_prod": 1,
+            "segmento": "Básico",
+            "ciudad": "CTG",
+            "obligaciones_activas": 6,
+            "cartera_cop": "16974760.00",
+            "cartera_mora_cop": "15290867.00",
+            "tasa_mora_pct": "90.08",
+            "clientes_mora": 3
+          }
+        ],
+        "gold_movs": [
+          {
+            "id_mov": 9,
+            "monto_cop": "9500000.00",
+            "monto_usd": "2375.00",
+            "media_30d": "61615.090909090909",
+            "sigma_30d": "44733.15573588",
+            "ind_sospechoso": true,
+            "horario_habil": false,
+            "frecuencia_diaria": 2,
+            "canal_n_30d": 1
+          },
+          {
+            "id_mov": 900001,
+            "monto_cop": "63000.00",
+            "monto_usd": "15.75",
+            "media_30d": "61615.090909090909",
+            "sigma_30d": "44733.15573588",
+            "ind_sospechoso": false,
+            "horario_habil": true,
+            "frecuencia_diaria": 2,
+            "canal_n_30d": 10
+          }
+        ],
+        "gold_cltv_cliente_1": [
+          {
+            "periodo": "2026-11-01",
+            "id_cli": 1,
+            "intereses_cop": "112651.00",
+            "comisiones_cop": "3900.00",
+            "incentivos_cop": "0",
+            "ingreso_total_cop": "116551.00",
+            "ingreso_neto_cop": "116551.00",
+            "cltv_12m_cop": "655863.00"
+          }
+        ]
+      },
+      "ingesta": {
+        "lote": "1fe20803-b552-41eb-bb77-999cd4b43b51",
+        "iniciado": "2026-11-26 23:38:34.478753+00:00",
+        "cursor_anterior": 8132,
+        "cursor_final": 8134,
+        "filas": 2,
+        "bytes": 11673,
+        "segundos": 0.03199999999196734
+      },
+      "etapas": [
+        {
+          "ejecucion": "1fe20803-b552-41eb-bb77-999cd4b43b51",
+          "etapa": "bronze",
+          "intento": 1,
+          "inicio": "2026-11-26 23:38:34.518284+00:00",
+          "fin": "2026-11-26 23:38:34.552270+00:00",
+          "filas": 2,
+          "estado": "exito",
+          "detalle": null
+        },
+        {
+          "ejecucion": "1fe20803-b552-41eb-bb77-999cd4b43b51",
+          "etapa": "silver",
+          "intento": 1,
+          "inicio": "2026-11-26 23:38:34.554270+00:00",
+          "fin": "2026-11-26 23:38:34.965472+00:00",
+          "filas": 8130,
+          "estado": "exito",
+          "detalle": null
+        },
+        {
+          "ejecucion": "1fe20803-b552-41eb-bb77-999cd4b43b51",
+          "etapa": "gold",
+          "intento": 1,
+          "inicio": "2026-11-26 23:38:34.966481+00:00",
+          "fin": "2026-11-26 23:38:35.212590+00:00",
+          "filas": 9198,
+          "estado": "exito",
+          "detalle": null
+        },
+        {
+          "ejecucion": "1fe20803-b552-41eb-bb77-999cd4b43b51",
+          "etapa": "calidad",
+          "intento": 1,
+          "inicio": "2026-11-26 23:38:35.217589+00:00",
+          "fin": "2026-11-26 23:38:35.247589+00:00",
+          "filas": 9,
+          "estado": "exito",
+          "detalle": null
+        }
+      ],
+      "pruebas": [
+        {
+          "ejecucion": "1fe20803-b552-41eb-bb77-999cd4b43b51",
+          "prueba": "cltv_cliente_1_concilia_doceanual",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        },
+        {
+          "ejecucion": "1fe20803-b552-41eb-bb77-999cd4b43b51",
+          "prueba": "cuarentena_casos_semilla",
+          "observado": "observado=3, esperado=3",
+          "exito": true
+        },
+        {
+          "ejecucion": "1fe20803-b552-41eb-bb77-999cd4b43b51",
+          "prueba": "fraude_caso_semilla",
+          "observado": "observado=1, esperado=1",
+          "exito": true
+        },
+        {
+          "ejecucion": "1fe20803-b552-41eb-bb77-999cd4b43b51",
+          "prueba": "gold_sin_pii_directa",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        },
+        {
+          "ejecucion": "1fe20803-b552-41eb-bb77-999cd4b43b51",
+          "prueba": "montos_positivos",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        },
+        {
+          "ejecucion": "1fe20803-b552-41eb-bb77-999cd4b43b51",
+          "prueba": "mora_rango",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        },
+        {
+          "ejecucion": "1fe20803-b552-41eb-bb77-999cd4b43b51",
+          "prueba": "movimientos_referencias_validas",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        },
+        {
+          "ejecucion": "1fe20803-b552-41eb-bb77-999cd4b43b51",
+          "prueba": "movimientos_unicos",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        },
+        {
+          "ejecucion": "1fe20803-b552-41eb-bb77-999cd4b43b51",
+          "prueba": "obligaciones_unicas_por_fecha",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        }
+      ],
+      "rechazos": [
+        {
+          "tabla": "TB_MOV_FINANCIEROS",
+          "clave": 10,
+          "motivo": "fecha_fuera_de_rango"
+        },
+        {
+          "tabla": "TB_MOV_FINANCIEROS",
+          "clave": 11,
+          "motivo": "monto_no_positivo"
+        },
+        {
+          "tabla": "TB_MOV_FINANCIEROS",
+          "clave": 12,
+          "motivo": "canal_desconocido"
+        }
+      ],
+      "parquet": {
+        "anio=2026/mes=11/dia=26/lote=1fe20803-b552-41eb-bb77-999cd4b43b51/TB_MOV_FINANCIEROS.parquet": {
+          "ruta": "anio=2026/mes=11/dia=26/lote=1fe20803-b552-41eb-bb77-999cd4b43b51/TB_MOV_FINANCIEROS.parquet",
+          "filas": 1,
+          "bytes": 5748,
+          "sha256": "3bb40bb336af08df2da3af6d9964cce9159a38175233956c734dc41443dfa2eb",
+          "esquema": "id_mov: int64\nid_cli: int32\ncod_prod: int32\nnum_cuenta: string\nfec_mov: date32[day]\nhra_mov: time64[us]\nvr_mov: decimal128(16, 2)\ntip_mov: string\ncod_canal: string\ncod_ciudad: string\ncod_estado_mov: string\nid_dispositivo: string\ningestado_en: timestamp[us, tz=UTC]\nsistema_origen: string\nlote: string"
+        },
+        "anio=2026/mes=11/dia=26/lote=1fe20803-b552-41eb-bb77-999cd4b43b51/TB_OBLIGACIONES.parquet": {
+          "ruta": "anio=2026/mes=11/dia=26/lote=1fe20803-b552-41eb-bb77-999cd4b43b51/TB_OBLIGACIONES.parquet",
+          "filas": 1,
+          "bytes": 5925,
+          "sha256": "9578d7bc6aa53752dfa0a9b399e92d5f46d0bac6420192d6d10e7254e4221554",
+          "esquema": "id_oblig: int32\nid_cli: int32\ncod_prod: int32\nvr_aprobado: decimal128(16, 2)\nvr_desembolsado: decimal128(16, 2)\nsdo_capital: decimal128(16, 2)\nvr_cuota: decimal128(16, 2)\nfec_desembolso: date32[day]\nfec_venc: date32[day]\ndias_mora_act: int32\nnum_cuotas_pend: int32\ncalif_riesgo: string\ningestado_en: timestamp[us, tz=UTC]\nsistema_origen: string\nlote: string"
+        }
+      }
+    },
+    "reejecucion": {
+      "ejecucion": "98eb5417-05f6-49e9-acbe-17a6c575fb3d",
+      "traza": {
+        "origen_oblig_1": [
+          {
+            "id_oblig": 1,
+            "id_cli": 1,
+            "cod_prod": 1,
+            "dias_mora_act": 75,
+            "sdo_capital": "3100000.00"
+          }
+        ],
+        "bronze_oblig_1": [
+          {
+            "revision": 6683,
+            "operacion": "INSERT",
+            "dias_mora": "44",
+            "saldo": "3200000.00"
+          },
+          {
+            "revision": 8133,
+            "operacion": "UPDATE",
+            "dias_mora": "75",
+            "saldo": "3100000.00"
+          }
+        ],
+        "silver_oblig_1": [
+          {
+            "id_oblig": 1,
+            "dias_mora_act": 75,
+            "sdo_capital": "3100000.00"
+          }
+        ],
+        "gold_oblig_1": [
+          {
+            "fecha": "2026-11-20",
+            "id_oblig": 1,
+            "id_cli": 1,
+            "cod_prod": 1,
+            "segmento": "Básico",
+            "ciudad": "CTG",
+            "dias_mora": 75,
+            "bucket_mora": "Rango 3",
+            "clasificacion": "D",
+            "saldo_cop": "3100000.00",
+            "provision_cop": "1550000.00",
+            "activa": true
+          }
+        ],
+        "gold_kpi_oblig_1": [
+          {
+            "fecha": "2026-11-20",
+            "cod_prod": 1,
+            "segmento": "Básico",
+            "ciudad": "CTG",
+            "obligaciones_activas": 6,
+            "cartera_cop": "16974760.00",
+            "cartera_mora_cop": "15290867.00",
+            "tasa_mora_pct": "90.08",
+            "clientes_mora": 3
+          }
+        ],
+        "gold_movs": [
+          {
+            "id_mov": 9,
+            "monto_cop": "9500000.00",
+            "monto_usd": "2375.00",
+            "media_30d": "61615.090909090909",
+            "sigma_30d": "44733.15573588",
+            "ind_sospechoso": true,
+            "horario_habil": false,
+            "frecuencia_diaria": 2,
+            "canal_n_30d": 1
+          },
+          {
+            "id_mov": 900001,
+            "monto_cop": "63000.00",
+            "monto_usd": "15.75",
+            "media_30d": "61615.090909090909",
+            "sigma_30d": "44733.15573588",
+            "ind_sospechoso": false,
+            "horario_habil": true,
+            "frecuencia_diaria": 2,
+            "canal_n_30d": 10
+          }
+        ],
+        "gold_cltv_cliente_1": [
+          {
+            "periodo": "2026-11-01",
+            "id_cli": 1,
+            "intereses_cop": "112651.00",
+            "comisiones_cop": "3900.00",
+            "incentivos_cop": "0",
+            "ingreso_total_cop": "116551.00",
+            "ingreso_neto_cop": "116551.00",
+            "cltv_12m_cop": "655863.00"
+          }
+        ]
+      },
+      "ingesta": {
+        "lote": "98eb5417-05f6-49e9-acbe-17a6c575fb3d",
+        "iniciado": "2026-11-26 23:38:35.302169+00:00",
+        "cursor_anterior": 8134,
+        "cursor_final": 8134,
+        "filas": 0,
+        "bytes": 0,
+        "segundos": 0.01600000000325963
+      },
+      "etapas": [
+        {
+          "ejecucion": "98eb5417-05f6-49e9-acbe-17a6c575fb3d",
+          "etapa": "bronze",
+          "intento": 1,
+          "inicio": "2026-11-26 23:38:35.341172+00:00",
+          "fin": "2026-11-26 23:38:35.347190+00:00",
+          "filas": 0,
+          "estado": "exito",
+          "detalle": null
+        },
+        {
+          "ejecucion": "98eb5417-05f6-49e9-acbe-17a6c575fb3d",
+          "etapa": "silver",
+          "intento": 1,
+          "inicio": "2026-11-26 23:38:35.350208+00:00",
+          "fin": "2026-11-26 23:38:35.741069+00:00",
+          "filas": 8130,
+          "estado": "exito",
+          "detalle": null
+        },
+        {
+          "ejecucion": "98eb5417-05f6-49e9-acbe-17a6c575fb3d",
+          "etapa": "gold",
+          "intento": 1,
+          "inicio": "2026-11-26 23:38:35.743071+00:00",
+          "fin": "2026-11-26 23:38:35.990651+00:00",
+          "filas": 9198,
+          "estado": "exito",
+          "detalle": null
+        },
+        {
+          "ejecucion": "98eb5417-05f6-49e9-acbe-17a6c575fb3d",
+          "etapa": "calidad",
+          "intento": 1,
+          "inicio": "2026-11-26 23:38:35.995845+00:00",
+          "fin": "2026-11-26 23:38:36.028844+00:00",
+          "filas": 9,
+          "estado": "exito",
+          "detalle": null
+        }
+      ],
+      "pruebas": [
+        {
+          "ejecucion": "98eb5417-05f6-49e9-acbe-17a6c575fb3d",
+          "prueba": "cltv_cliente_1_concilia_doceanual",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        },
+        {
+          "ejecucion": "98eb5417-05f6-49e9-acbe-17a6c575fb3d",
+          "prueba": "cuarentena_casos_semilla",
+          "observado": "observado=3, esperado=3",
+          "exito": true
+        },
+        {
+          "ejecucion": "98eb5417-05f6-49e9-acbe-17a6c575fb3d",
+          "prueba": "fraude_caso_semilla",
+          "observado": "observado=1, esperado=1",
+          "exito": true
+        },
+        {
+          "ejecucion": "98eb5417-05f6-49e9-acbe-17a6c575fb3d",
+          "prueba": "gold_sin_pii_directa",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        },
+        {
+          "ejecucion": "98eb5417-05f6-49e9-acbe-17a6c575fb3d",
+          "prueba": "montos_positivos",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        },
+        {
+          "ejecucion": "98eb5417-05f6-49e9-acbe-17a6c575fb3d",
+          "prueba": "mora_rango",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        },
+        {
+          "ejecucion": "98eb5417-05f6-49e9-acbe-17a6c575fb3d",
+          "prueba": "movimientos_referencias_validas",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        },
+        {
+          "ejecucion": "98eb5417-05f6-49e9-acbe-17a6c575fb3d",
+          "prueba": "movimientos_unicos",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        },
+        {
+          "ejecucion": "98eb5417-05f6-49e9-acbe-17a6c575fb3d",
+          "prueba": "obligaciones_unicas_por_fecha",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        }
+      ],
+      "rechazos": [
+        {
+          "tabla": "TB_MOV_FINANCIEROS",
+          "clave": 10,
+          "motivo": "fecha_fuera_de_rango"
+        },
+        {
+          "tabla": "TB_MOV_FINANCIEROS",
+          "clave": 11,
+          "motivo": "monto_no_positivo"
+        },
+        {
+          "tabla": "TB_MOV_FINANCIEROS",
+          "clave": 12,
+          "motivo": "canal_desconocido"
+        }
+      ],
+      "parquet": {}
+    },
+    "duplicado_y_huerfano": {
+      "ejecucion": "dcda6c45-d039-4fbb-bf55-dc33ec3dae3f",
+      "traza": {
+        "origen_oblig_1": [
+          {
+            "id_oblig": 1,
+            "id_cli": 1,
+            "cod_prod": 1,
+            "dias_mora_act": 75,
+            "sdo_capital": "3100000.00"
+          }
+        ],
+        "bronze_oblig_1": [
+          {
+            "revision": 6683,
+            "operacion": "INSERT",
+            "dias_mora": "44",
+            "saldo": "3200000.00"
+          },
+          {
+            "revision": 8133,
+            "operacion": "UPDATE",
+            "dias_mora": "75",
+            "saldo": "3100000.00"
+          }
+        ],
+        "silver_oblig_1": [
+          {
+            "id_oblig": 1,
+            "dias_mora_act": 75,
+            "sdo_capital": "3100000.00"
+          }
+        ],
+        "gold_oblig_1": [
+          {
+            "fecha": "2026-11-20",
+            "id_oblig": 1,
+            "id_cli": 1,
+            "cod_prod": 1,
+            "segmento": "Básico",
+            "ciudad": "CTG",
+            "dias_mora": 75,
+            "bucket_mora": "Rango 3",
+            "clasificacion": "D",
+            "saldo_cop": "3100000.00",
+            "provision_cop": "1550000.00",
+            "activa": true
+          }
+        ],
+        "gold_kpi_oblig_1": [
+          {
+            "fecha": "2026-11-20",
+            "cod_prod": 1,
+            "segmento": "Básico",
+            "ciudad": "CTG",
+            "obligaciones_activas": 6,
+            "cartera_cop": "16974760.00",
+            "cartera_mora_cop": "15290867.00",
+            "tasa_mora_pct": "90.08",
+            "clientes_mora": 3
+          }
+        ],
+        "gold_movs": [
+          {
+            "id_mov": 9,
+            "monto_cop": "9500000.00",
+            "monto_usd": "2375.00",
+            "media_30d": "61615.090909090909",
+            "sigma_30d": "44733.15573588",
+            "ind_sospechoso": true,
+            "horario_habil": false,
+            "frecuencia_diaria": 2,
+            "canal_n_30d": 1
+          },
+          {
+            "id_mov": 900001,
+            "monto_cop": "63000.00",
+            "monto_usd": "15.75",
+            "media_30d": "61615.090909090909",
+            "sigma_30d": "44733.15573588",
+            "ind_sospechoso": false,
+            "horario_habil": true,
+            "frecuencia_diaria": 2,
+            "canal_n_30d": 10
+          }
+        ],
+        "gold_cltv_cliente_1": [
+          {
+            "periodo": "2026-11-01",
+            "id_cli": 1,
+            "intereses_cop": "112651.00",
+            "comisiones_cop": "3900.00",
+            "incentivos_cop": "0",
+            "ingreso_total_cop": "116551.00",
+            "ingreso_neto_cop": "116551.00",
+            "cltv_12m_cop": "655863.00"
+          }
+        ]
+      },
+      "ingesta": {
+        "lote": "dcda6c45-d039-4fbb-bf55-dc33ec3dae3f",
+        "iniciado": "2026-11-26 23:38:36.124359+00:00",
+        "cursor_anterior": 8134,
+        "cursor_final": 8136,
+        "filas": 2,
+        "bytes": 5739,
+        "segundos": 0.030999999988125637
+      },
+      "etapas": [
+        {
+          "ejecucion": "dcda6c45-d039-4fbb-bf55-dc33ec3dae3f",
+          "etapa": "bronze",
+          "intento": 1,
+          "inicio": "2026-11-26 23:38:36.162402+00:00",
+          "fin": "2026-11-26 23:38:36.189991+00:00",
+          "filas": 2,
+          "estado": "exito",
+          "detalle": null
+        },
+        {
+          "ejecucion": "dcda6c45-d039-4fbb-bf55-dc33ec3dae3f",
+          "etapa": "silver",
+          "intento": 1,
+          "inicio": "2026-11-26 23:38:36.191996+00:00",
+          "fin": "2026-11-26 23:38:36.582308+00:00",
+          "filas": 8130,
+          "estado": "exito",
+          "detalle": null
+        },
+        {
+          "ejecucion": "dcda6c45-d039-4fbb-bf55-dc33ec3dae3f",
+          "etapa": "gold",
+          "intento": 1,
+          "inicio": "2026-11-26 23:38:36.584308+00:00",
+          "fin": "2026-11-26 23:38:36.804993+00:00",
+          "filas": 9198,
+          "estado": "exito",
+          "detalle": null
+        },
+        {
+          "ejecucion": "dcda6c45-d039-4fbb-bf55-dc33ec3dae3f",
+          "etapa": "calidad",
+          "intento": 1,
+          "inicio": "2026-11-26 23:38:36.809995+00:00",
+          "fin": "2026-11-26 23:38:36.836095+00:00",
+          "filas": 9,
+          "estado": "exito",
+          "detalle": null
+        }
+      ],
+      "pruebas": [
+        {
+          "ejecucion": "dcda6c45-d039-4fbb-bf55-dc33ec3dae3f",
+          "prueba": "cltv_cliente_1_concilia_doceanual",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        },
+        {
+          "ejecucion": "dcda6c45-d039-4fbb-bf55-dc33ec3dae3f",
+          "prueba": "cuarentena_casos_semilla",
+          "observado": "observado=3, esperado=3",
+          "exito": true
+        },
+        {
+          "ejecucion": "dcda6c45-d039-4fbb-bf55-dc33ec3dae3f",
+          "prueba": "fraude_caso_semilla",
+          "observado": "observado=1, esperado=1",
+          "exito": true
+        },
+        {
+          "ejecucion": "dcda6c45-d039-4fbb-bf55-dc33ec3dae3f",
+          "prueba": "gold_sin_pii_directa",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        },
+        {
+          "ejecucion": "dcda6c45-d039-4fbb-bf55-dc33ec3dae3f",
+          "prueba": "montos_positivos",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        },
+        {
+          "ejecucion": "dcda6c45-d039-4fbb-bf55-dc33ec3dae3f",
+          "prueba": "mora_rango",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        },
+        {
+          "ejecucion": "dcda6c45-d039-4fbb-bf55-dc33ec3dae3f",
+          "prueba": "movimientos_referencias_validas",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        },
+        {
+          "ejecucion": "dcda6c45-d039-4fbb-bf55-dc33ec3dae3f",
+          "prueba": "movimientos_unicos",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        },
+        {
+          "ejecucion": "dcda6c45-d039-4fbb-bf55-dc33ec3dae3f",
+          "prueba": "obligaciones_unicas_por_fecha",
+          "observado": "observado=0, esperado=0",
+          "exito": true
+        }
+      ],
+      "rechazos": [
+        {
+          "tabla": "TB_MOV_FINANCIEROS",
+          "clave": 10,
+          "motivo": "fecha_fuera_de_rango"
+        },
+        {
+          "tabla": "TB_MOV_FINANCIEROS",
+          "clave": 11,
+          "motivo": "monto_no_positivo"
+        },
+        {
+          "tabla": "TB_MOV_FINANCIEROS",
+          "clave": 12,
+          "motivo": "canal_desconocido"
+        },
+        {
+          "tabla": "TB_MOV_FINANCIEROS",
+          "clave": 900002,
+          "motivo": "referencia_invalida"
+        }
+      ],
+      "parquet": {
+        "anio=2026/mes=11/dia=26/lote=dcda6c45-d039-4fbb-bf55-dc33ec3dae3f/TB_MOV_FINANCIEROS.parquet": {
+          "ruta": "anio=2026/mes=11/dia=26/lote=dcda6c45-d039-4fbb-bf55-dc33ec3dae3f/TB_MOV_FINANCIEROS.parquet",
+          "filas": 2,
+          "bytes": 5739,
+          "sha256": "2c1c32f18fe515648a1f7b1089069d0091b8834fc5a7cbb9498198cb9062c92a",
+          "esquema": "id_mov: int64\nid_cli: int32\ncod_prod: int32\nnum_cuenta: string\nfec_mov: date32[day]\nhra_mov: time64[us]\nvr_mov: decimal128(16, 2)\ntip_mov: string\ncod_canal: string\ncod_ciudad: string\ncod_estado_mov: string\nid_dispositivo: string\ningestado_en: timestamp[us, tz=UTC]\nsistema_origen: string\nlote: string"
+        }
+      }
+    }
+  },
+  "sha256_gold": {
+    "incremental": "022a3dd43055f6e3921e66dee5bd2a04e02bd40806ff4bf7add9fee796cca337",
+    "reejecucion": "022a3dd43055f6e3921e66dee5bd2a04e02bd40806ff4bf7add9fee796cca337"
+  }
+}

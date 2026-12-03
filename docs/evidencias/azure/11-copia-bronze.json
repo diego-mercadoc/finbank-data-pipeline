@@ -1,0 +1,18 @@
+{
+  "entorno": "Azure, Central US",
+  "pipeline": "CopiarPruebaConexion",
+  "runId": "53905661-9080-4666-9d11-31daea8c0a8c",
+  "status": "Succeeded",
+  "origen": "finbank-origen.origen.PRUEBA_CONEXION",
+  "destino_configurado": "bronze/pruebas/prueba_conexion.parquet",
+  "actividad": {
+    "name": "CopiarUnaFila",
+    "status": "Succeeded",
+    "started": "2026-11-27T23:49:45.6587225Z",
+    "finished": "2026-11-27T23:51:06.8112928Z",
+    "rowsRead": 1,
+    "rowsCopied": 1,
+    "filesWritten": 1,
+    "dataWritten": 744
+  }
+}

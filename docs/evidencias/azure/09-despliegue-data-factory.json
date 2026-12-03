@@ -1,0 +1,7 @@
+{
+  "factory": "adf-finbank-dev-dmc2026",
+  "resourceGroup": "rg-finbank-dev",
+  "region": "centralus",
+  "provisioningState": "Succeeded",
+  "managedIdentity": "SystemAssigned"
+}

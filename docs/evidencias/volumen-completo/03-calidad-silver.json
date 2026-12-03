@@ -1,0 +1,542 @@
+[
+  {
+    "tabla": "TB_CLIENTES_CORE",
+    "columna": "apell_cli",
+    "total": 10000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_CLIENTES_CORE",
+    "columna": "canal_adquis",
+    "total": 10000,
+    "nulos": 532,
+    "pct_nulos": "5.32",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_CLIENTES_CORE",
+    "columna": "ciudad_res",
+    "total": 10000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_CLIENTES_CORE",
+    "columna": "cod_segmento",
+    "total": 10000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_CLIENTES_CORE",
+    "columna": "depto_res",
+    "total": 10000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_CLIENTES_CORE",
+    "columna": "estado_cli",
+    "total": 10000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_CLIENTES_CORE",
+    "columna": "fec_alta",
+    "total": 10000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_CLIENTES_CORE",
+    "columna": "fec_nac",
+    "total": 10000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_CLIENTES_CORE",
+    "columna": "id_cli",
+    "total": 10000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_CLIENTES_CORE",
+    "columna": "nomb_cli",
+    "total": 10000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_CLIENTES_CORE",
+    "columna": "num_doc",
+    "total": 10000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_CLIENTES_CORE",
+    "columna": "score_buro",
+    "total": 10000,
+    "nulos": 511,
+    "pct_nulos": "5.11",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_CLIENTES_CORE",
+    "columna": "tip_doc",
+    "total": 10000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_COMISIONES_LOG",
+    "columna": "cod_prod",
+    "total": 80000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_COMISIONES_LOG",
+    "columna": "estado_cobro",
+    "total": 80000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_COMISIONES_LOG",
+    "columna": "fec_cobro",
+    "total": 80000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_COMISIONES_LOG",
+    "columna": "id_cli",
+    "total": 80000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_COMISIONES_LOG",
+    "columna": "id_comision",
+    "total": 80000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_COMISIONES_LOG",
+    "columna": "tip_comision",
+    "total": 80000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_COMISIONES_LOG",
+    "columna": "vr_comision",
+    "total": 80000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_MOV_FINANCIEROS",
+    "columna": "cod_canal",
+    "total": 500000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 3,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_MOV_FINANCIEROS",
+    "columna": "cod_ciudad",
+    "total": 500000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 3,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_MOV_FINANCIEROS",
+    "columna": "cod_estado_mov",
+    "total": 500000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 3,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_MOV_FINANCIEROS",
+    "columna": "cod_prod",
+    "total": 500000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 3,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_MOV_FINANCIEROS",
+    "columna": "fec_mov",
+    "total": 500000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 3,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_MOV_FINANCIEROS",
+    "columna": "hra_mov",
+    "total": 500000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 3,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_MOV_FINANCIEROS",
+    "columna": "id_cli",
+    "total": 500000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 3,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_MOV_FINANCIEROS",
+    "columna": "id_dispositivo",
+    "total": 500000,
+    "nulos": 24932,
+    "pct_nulos": "4.99",
+    "rechazados": 3,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_MOV_FINANCIEROS",
+    "columna": "id_mov",
+    "total": 500000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 3,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_MOV_FINANCIEROS",
+    "columna": "num_cuenta",
+    "total": 500000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 3,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_MOV_FINANCIEROS",
+    "columna": "tip_mov",
+    "total": 500000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 3,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_MOV_FINANCIEROS",
+    "columna": "vr_mov",
+    "total": 500000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 3,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_OBLIGACIONES",
+    "columna": "calif_riesgo",
+    "total": 30000,
+    "nulos": 1542,
+    "pct_nulos": "5.14",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_OBLIGACIONES",
+    "columna": "cod_prod",
+    "total": 30000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_OBLIGACIONES",
+    "columna": "dias_mora_act",
+    "total": 30000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_OBLIGACIONES",
+    "columna": "fec_desembolso",
+    "total": 30000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_OBLIGACIONES",
+    "columna": "fec_venc",
+    "total": 30000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_OBLIGACIONES",
+    "columna": "id_cli",
+    "total": 30000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_OBLIGACIONES",
+    "columna": "id_oblig",
+    "total": 30000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_OBLIGACIONES",
+    "columna": "num_cuotas_pend",
+    "total": 30000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_OBLIGACIONES",
+    "columna": "sdo_capital",
+    "total": 30000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_OBLIGACIONES",
+    "columna": "vr_aprobado",
+    "total": 30000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_OBLIGACIONES",
+    "columna": "vr_cuota",
+    "total": 30000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_OBLIGACIONES",
+    "columna": "vr_desembolsado",
+    "total": 30000,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_PRODUCTOS_CAT",
+    "columna": "cod_prod",
+    "total": 50,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_PRODUCTOS_CAT",
+    "columna": "comision_admin",
+    "total": 50,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_PRODUCTOS_CAT",
+    "columna": "cuota_min",
+    "total": 50,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_PRODUCTOS_CAT",
+    "columna": "desc_prod",
+    "total": 50,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_PRODUCTOS_CAT",
+    "columna": "estado_prod",
+    "total": 50,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_PRODUCTOS_CAT",
+    "columna": "plazo_max_meses",
+    "total": 50,
+    "nulos": 35,
+    "pct_nulos": "70.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_PRODUCTOS_CAT",
+    "columna": "tasa_ea",
+    "total": 50,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_PRODUCTOS_CAT",
+    "columna": "tip_prod",
+    "total": 50,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_SUCURSALES_RED",
+    "columna": "activo",
+    "total": 200,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_SUCURSALES_RED",
+    "columna": "ciudad",
+    "total": 200,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_SUCURSALES_RED",
+    "columna": "cod_suc",
+    "total": 200,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_SUCURSALES_RED",
+    "columna": "depto",
+    "total": 200,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_SUCURSALES_RED",
+    "columna": "latitud",
+    "total": 200,
+    "nulos": 11,
+    "pct_nulos": "5.50",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_SUCURSALES_RED",
+    "columna": "longitud",
+    "total": 200,
+    "nulos": 8,
+    "pct_nulos": "4.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_SUCURSALES_RED",
+    "columna": "nom_suc",
+    "total": 200,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  },
+  {
+    "tabla": "TB_SUCURSALES_RED",
+    "columna": "tip_punto",
+    "total": 200,
+    "nulos": 0,
+    "pct_nulos": "0.00",
+    "rechazados": 0,
+    "pct_conformes": "100.00"
+  }
+]

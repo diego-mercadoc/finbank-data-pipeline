@@ -1,0 +1,28 @@
+{
+  "runId": "0cbdf60a-9aa7-4c12-a8bf-bb9427cdebbb",
+  "status": "Succeeded",
+  "activities": [
+    {
+      "name": "Preparar",
+      "state": "Succeeded",
+      "durationMs": 85277,
+      "rows": 0,
+      "directory": "origen_dev/iso_v2/2026/11/28/0cbdf60a-9aa7-4c12-a8bf-bb9427cdebbb"
+    },
+    {
+      "name": "EvaluarVolumen",
+      "state": "Succeeded",
+      "durationMs": 390
+    },
+    {
+      "name": "SiHayCambios",
+      "state": "Succeeded",
+      "durationMs": 14044
+    },
+    {
+      "name": "ConfirmarVacio",
+      "state": "Succeeded",
+      "durationMs": 10404
+    }
+  ]
+}

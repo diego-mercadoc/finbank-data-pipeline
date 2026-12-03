@@ -1,0 +1,127 @@
+{
+  "ejecucion": "672f6838-f1fa-4a9d-8125-48e8f20a0c7c",
+  "antes_sha256_gold": "022a3dd43055f6e3921e66dee5bd2a04e02bd40806ff4bf7add9fee796cca337",
+  "despues_sha256_gold": "022a3dd43055f6e3921e66dee5bd2a04e02bd40806ff4bf7add9fee796cca337",
+  "segmento_gold_antes": "Básico",
+  "segmento_gold_despues": "Básico",
+  "segmento_candidato_silver": "E",
+  "lector": "finbank_analista",
+  "etapas": [
+    {
+      "ejecucion": "672f6838-f1fa-4a9d-8125-48e8f20a0c7c",
+      "etapa": "bronze",
+      "intento": 1,
+      "inicio": "2026-11-27 00:40:14.508686+00:00",
+      "fin": "2026-11-27 00:40:14.556209+00:00",
+      "filas": 2,
+      "estado": "exito",
+      "detalle": null
+    },
+    {
+      "ejecucion": "672f6838-f1fa-4a9d-8125-48e8f20a0c7c",
+      "etapa": "silver",
+      "intento": 1,
+      "inicio": "2026-11-27 00:40:14.557221+00:00",
+      "fin": "2026-11-27 00:40:15.091528+00:00",
+      "filas": 8130,
+      "estado": "exito",
+      "detalle": null
+    },
+    {
+      "ejecucion": "672f6838-f1fa-4a9d-8125-48e8f20a0c7c",
+      "etapa": "gold",
+      "intento": 1,
+      "inicio": "2026-11-27 00:40:15.128529+00:00",
+      "fin": "2026-11-27 00:40:15.407755+00:00",
+      "filas": 9198,
+      "estado": "revertido",
+      "detalle": null
+    },
+    {
+      "ejecucion": "672f6838-f1fa-4a9d-8125-48e8f20a0c7c",
+      "etapa": "calidad",
+      "intento": 1,
+      "inicio": "2026-11-27 00:40:15.417754+00:00",
+      "fin": "2026-11-27 00:40:15.511818+00:00",
+      "filas": null,
+      "estado": "fallo",
+      "detalle": "RuntimeError: fraude_caso_semilla: observado=0, esperado=1"
+    },
+    {
+      "ejecucion": "672f6838-f1fa-4a9d-8125-48e8f20a0c7c",
+      "etapa": "calidad",
+      "intento": 2,
+      "inicio": "2026-11-27 00:40:16.513503+00:00",
+      "fin": "2026-11-27 00:40:16.584134+00:00",
+      "filas": null,
+      "estado": "fallo",
+      "detalle": "RuntimeError: fraude_caso_semilla: observado=0, esperado=1"
+    },
+    {
+      "ejecucion": "672f6838-f1fa-4a9d-8125-48e8f20a0c7c",
+      "etapa": "calidad",
+      "intento": 3,
+      "inicio": "2026-11-27 00:40:18.585826+00:00",
+      "fin": "2026-11-27 00:40:18.690876+00:00",
+      "filas": null,
+      "estado": "fallo",
+      "detalle": "RuntimeError: fraude_caso_semilla: observado=0, esperado=1"
+    }
+  ],
+  "pruebas": [
+    {
+      "ejecucion": "672f6838-f1fa-4a9d-8125-48e8f20a0c7c",
+      "prueba": "cltv_cliente_1_concilia_doceanual",
+      "observado": "observado=0, esperado=0",
+      "exito": true
+    },
+    {
+      "ejecucion": "672f6838-f1fa-4a9d-8125-48e8f20a0c7c",
+      "prueba": "cuarentena_casos_semilla",
+      "observado": "observado=3, esperado=3",
+      "exito": true
+    },
+    {
+      "ejecucion": "672f6838-f1fa-4a9d-8125-48e8f20a0c7c",
+      "prueba": "fraude_caso_semilla",
+      "observado": "observado=0, esperado=1",
+      "exito": false
+    },
+    {
+      "ejecucion": "672f6838-f1fa-4a9d-8125-48e8f20a0c7c",
+      "prueba": "gold_sin_pii_directa",
+      "observado": "observado=0, esperado=0",
+      "exito": true
+    },
+    {
+      "ejecucion": "672f6838-f1fa-4a9d-8125-48e8f20a0c7c",
+      "prueba": "montos_positivos",
+      "observado": "observado=0, esperado=0",
+      "exito": true
+    },
+    {
+      "ejecucion": "672f6838-f1fa-4a9d-8125-48e8f20a0c7c",
+      "prueba": "mora_rango",
+      "observado": "observado=0, esperado=0",
+      "exito": true
+    },
+    {
+      "ejecucion": "672f6838-f1fa-4a9d-8125-48e8f20a0c7c",
+      "prueba": "movimientos_referencias_validas",
+      "observado": "observado=0, esperado=0",
+      "exito": true
+    },
+    {
+      "ejecucion": "672f6838-f1fa-4a9d-8125-48e8f20a0c7c",
+      "prueba": "movimientos_unicos",
+      "observado": "observado=0, esperado=0",
+      "exito": true
+    },
+    {
+      "ejecucion": "672f6838-f1fa-4a9d-8125-48e8f20a0c7c",
+      "prueba": "obligaciones_unicas_por_fecha",
+      "observado": "observado=0, esperado=0",
+      "exito": true
+    }
+  ]
+}

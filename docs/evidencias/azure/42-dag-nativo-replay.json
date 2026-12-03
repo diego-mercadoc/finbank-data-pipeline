@@ -1,0 +1,26 @@
+{
+  "runId": "b8243104-37bc-42de-b25a-4637e86ace97",
+  "status": "Succeeded",
+  "activities": [
+    {
+      "name": "Preparar",
+      "state": "Succeeded",
+      "message": ""
+    },
+    {
+      "name": "EvaluarVolumen",
+      "state": "Succeeded",
+      "message": ""
+    },
+    {
+      "name": "SiHayCambios",
+      "state": "Succeeded",
+      "message": ""
+    },
+    {
+      "name": "ConfirmarVacio",
+      "state": "Succeeded",
+      "message": ""
+    }
+  ]
+}

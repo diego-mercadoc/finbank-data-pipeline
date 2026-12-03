@@ -1,0 +1,13 @@
+{
+  "stage": "stage_dev",
+  "bronzeRunId": "6bdf656f-d460-41c4-b7ab-43931ffca670",
+  "runId": "f2d0afe9-d38d-455b-9f33-43975fb22dd5",
+  "status": "Cancelled",
+  "activityStatuses": {
+    "Failed": 10,
+    "Succeeded": 2,
+    "Cancelled": 2
+  },
+  "representativeError": "Failure happened on 'Sink' side. ErrorCode=SqlOperationFailed,'Type=Microsoft.DataTransfer.Common.Shared.HybridDeliveryException,Message=A database operation failed. Please search error to get more details.,Source=Microsoft.DataTransfer.Connectors.MSSQL,''Type=System.InvalidOperationException,Message=The given value '20332.00:00:00' of type String from the data source cannot be converted to type date for Column 7 [fec_desembolso].,Source=Microsoft.Data.SqlClient,''Type=System.FormatException,Message=Failed to convert parameter value from a String to a DateTime.,Source=Microsoft.Data.SqlClient,''Type=System.FormatException,Message=String was not recognized as a valid DateTime.,Source=mscorlib,'",
+  "resolution": "ISO 8601 strings in Bronze, restored to DATE/TIME in SQL stage"
+}

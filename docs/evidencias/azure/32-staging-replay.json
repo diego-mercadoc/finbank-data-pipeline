@@ -1,0 +1,26 @@
+{
+  "stage": "stage",
+  "bronzeRunId": "aab5eb73-c854-42ff-974d-75a33ba9bd74",
+  "runId": "115d91b0-c0c0-44c2-9749-a2826c6b3647",
+  "status": "Succeeded",
+  "copies": [
+    {
+      "name": "Stage_TB_MOV_FINANCIEROS",
+      "status": "Succeeded",
+      "rowsRead": 1,
+      "rowsCopied": 1,
+      "filesWritten": null,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "Stage_TB_OBLIGACIONES",
+      "status": "Succeeded",
+      "rowsRead": 1,
+      "rowsCopied": 1,
+      "filesWritten": null,
+      "errorCode": "",
+      "errorMessage": ""
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "tables": [
+    {
+      "name": "PrimaryResult",
+      "columns": [
+        {
+          "name": "event",
+          "type": "string"
+        },
+        {
+          "name": "objeto",
+          "type": "string"
+        },
+        {
+          "name": "resultado",
+          "type": "string"
+        },
+        {
+          "name": "total",
+          "type": "long"
+        },
+        {
+          "name": "ultimo",
+          "type": "datetime"
+        }
+      ],
+      "rows": [
+        [
+          "PipelineRun",
+          "FinBankBronzeIncremental",
+          "InProgress",
+          3,
+          "2026-11-28T00:26:42.236185Z"
+        ],
+        [
+          "PipelineRun",
+          "FinBankVerificarAccesoAdls",
+          "Failed",
+          1,
+          "2026-11-28T00:26:53.325424Z"
+        ],
+        [
+          "PipelineRun",
+          "FinBankBronzeToStage_stage",
+          "Queued",
+          2,
+          "2026-11-28T00:30:48.768875Z"
+        ],
+        [
+          "PipelineRun",
+          "FinBankBronzeToStage_stage",
+          "InProgress",
+          2,
+          "2026-11-28T00:30:54.314643Z"
+        ],
+        [
+          "PipelineRun",
+          "FinBankBronzeToStage_stage_dev",
+          "InProgress",
+          1,
+          "2026-11-28T00:24:17.264403Z"
+        ],
+        [
+          "PipelineRun",
+          "FinBankBronzeToStage_stage_dev",
+          "Succeeded",
+          1,
+          "2026-11-28T00:25:37.872682Z"
+        ],
+        [
+          "PipelineRun",
+          "FinBankBronzeIncremental",
+          "Succeeded",
+          3,
+          "2026-11-28T00:26:43.411806Z"
+        ],
+        [
+          "PipelineRun",
+          "FinBankBronzeIncremental",
+          "Queued",
+          3,
+          "2026-11-28T00:26:36.64959Z"
+        ],
+        [
+          "PipelineRun",
+          "FinBankVerificarAccesoAdls",
+          "Queued",
+          1,
+          "2026-11-28T00:26:35.839118Z"
+        ],
+        [
+          "PipelineRun",
+          "FinBankVerificarAccesoAdls",
+          "InProgress",
+          1,
+          "2026-11-28T00:26:41.019305Z"
+        ],
+        [
+          "PipelineRun",
+          "FinBankBronzeToStage_stage",
+          "Succeeded",
+          1,
+          "2026-11-28T00:27:19.264406Z"
+        ],
+        [
+          "PipelineRun",
+          "FinBankPublicarSilverGold",
+          "Succeeded",
+          1,
+          "2026-11-28T00:29:19.542314Z"
+        ],
+        [
+          "PipelineRun",
+          "FinBankBronzeToStage_stage_dev",
+          "Queued",
+          1,
+          "2026-11-28T00:24:11.511992Z"
+        ]
+      ]
+    }
+  ]
+}

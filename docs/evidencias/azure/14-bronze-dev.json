@@ -1,0 +1,76 @@
+{
+  "schema": "origen_dev",
+  "startedUtc": "2026-11-27T23:56:00.322989+00:00",
+  "runId": "6bdf656f-d460-41c4-b7ab-43931ffca670",
+  "status": "Succeeded",
+  "lower": "0x0000000000000000",
+  "upperExclusive": "0x00000000000027BA",
+  "directory": "origen_dev/2026/11/27/360dcf75-a773-4846-8192-8bb288981edc",
+  "expectedByTable": {
+    "TB_CLIENTES_CORE": 150,
+    "TB_PRODUCTOS_CAT": 12,
+    "TB_MOV_FINANCIEROS": 6500,
+    "TB_OBLIGACIONES": 450,
+    "TB_SUCURSALES_RED": 20,
+    "TB_COMISIONES_LOG": 1000
+  },
+  "rowsCopied": 8132,
+  "filesWritten": 6,
+  "checkpointAdvanced": true,
+  "copies": [
+    {
+      "name": "CopiarTabla",
+      "status": "Succeeded",
+      "rowsRead": 6500,
+      "rowsCopied": 6500,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "CopiarTabla",
+      "status": "Succeeded",
+      "rowsRead": 12,
+      "rowsCopied": 12,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "CopiarTabla",
+      "status": "Succeeded",
+      "rowsRead": 150,
+      "rowsCopied": 150,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "CopiarTabla",
+      "status": "Succeeded",
+      "rowsRead": 1000,
+      "rowsCopied": 1000,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "CopiarTabla",
+      "status": "Succeeded",
+      "rowsRead": 20,
+      "rowsCopied": 20,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "CopiarTabla",
+      "status": "Succeeded",
+      "rowsRead": 450,
+      "rowsCopied": 450,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "entorno": "PostgreSQL local",
+  "motor": "PostgreSQL 17.2 on x86_64-windows, compiled by msvc-19.42.34435, 64-bit",
+  "fecha_utc": "2026-11-26T23:38:33.362964+00:00",
+  "conteos": {
+    "TB_CLIENTES_CORE": 150,
+    "TB_PRODUCTOS_CAT": 12,
+    "TB_SUCURSALES_RED": 20,
+    "TB_MOV_FINANCIEROS": 6500,
+    "TB_OBLIGACIONES": 450,
+    "TB_COMISIONES_LOG": 1000,
+    "origen.cambios": 8132,
+    "movimientos_fechas_validas_distintas": 446,
+    "movimientos_meses_validos_distintos": 15,
+    "clientes_score_nulo": 9
+  },
+  "manifest": {
+    "profile": "dev",
+    "seed": 7253,
+    "tables": {
+      "TB_CLIENTES_CORE": {
+        "rows": 150,
+        "sha256": {
+          "csv": "c4a58d418cd171b6c9de56c6ddcb2cecae0ec17216b245ca17f7206898e7056f",
+          "jsonl": "363cdc443e00236ad058ea4789ce78ad1f9857cd022d9797fd0852dd180fab85"
+        }
+      },
+      "TB_PRODUCTOS_CAT": {
+        "rows": 12,
+        "sha256": {
+          "csv": "6731745bcf3f1752068c7dfc4966d6d8bf466d2275f62ba224dceb4a8bd567df",
+          "jsonl": "e2320bfad4ed44088b623395d803305135f5e0ba179567235b33d94dec3ac663"
+        }
+      },
+      "TB_SUCURSALES_RED": {
+        "rows": 20,
+        "sha256": {
+          "csv": "a56725406a857eebf5d8bc28ad7ec568ace4f2a8e06702249cf40e307a5c66f1",
+          "jsonl": "be658210ce16507fb30e24e48d4d90588c4e45107691bb591a7404561d4fe621"
+        }
+      },
+      "TB_MOV_FINANCIEROS": {
+        "rows": 6500,
+        "sha256": {
+          "csv": "5d1921ab5777a6e2b9588f3cda001c7c8109de143b74c9c85c4704cd0123b39d",
+          "jsonl": "6802ade67de511dff688a21ac7829e3463ed9a9bc996b750048613ea0b6c8a03"
+        }
+      },
+      "TB_OBLIGACIONES": {
+        "rows": 450,
+        "sha256": {
+          "csv": "192c5f2f303e8488db9f964171bf7355cb2247abdf3a6adb5c55ff003f94482e",
+          "jsonl": "100529cdfdfbee04d8066c3bb4e3f527b7a976ee06a32f2d078f138fe909c922"
+        }
+      },
+      "TB_COMISIONES_LOG": {
+        "rows": 1000,
+        "sha256": {
+          "csv": "c5f15fb81ac7acc1b95e3c4d9ab862475df574442dfe20bc822eb474562322af",
+          "jsonl": "84f0446c5f758f383f391ec36f493b6a675ca4e2a6a62750b78503b6f26b8a6a"
+        }
+      }
+    }
+  }
+}

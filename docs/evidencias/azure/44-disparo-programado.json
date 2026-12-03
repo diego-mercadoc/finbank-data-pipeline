@@ -1,0 +1,8 @@
+{
+  "trigger": "FinBankPruebaRelojDev",
+  "triggerRunId": "08584057792856722909398002208CU24",
+  "timestampUtc": "2026-11-28T00:59:59.8052938Z",
+  "triggerStatus": "Succeeded",
+  "pipeline": "FinBankMedallonDev",
+  "pipelineRunId": "0cbdf60a-9aa7-4c12-a8bf-bb9427cdebbb"
+}

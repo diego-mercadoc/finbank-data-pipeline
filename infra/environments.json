@@ -1,0 +1,24 @@
+{
+  "dev": {
+    "prefix": "finbank-demo-dev",
+    "region_expected": null,
+    "capacity_expected": "eligible trial",
+    "compute": "starter pool",
+    "workspaces": {
+      "ingesta": {"origen_sql": "SQLDatabase", "bronze": "Lakehouse", "medallion": "DataPipeline"},
+      "transformacion": {"silver": "Lakehouse"},
+      "consumo": {"gold": "Lakehouse"}
+    }
+  },
+  "prod": {
+    "prefix": "finbank-demo-prod",
+    "region_expected": null,
+    "capacity_expected": "user-approved Fabric capacity",
+    "compute": "starter pool",
+    "workspaces": {
+      "ingesta": {"origen_sql": "SQLDatabase", "bronze": "Lakehouse", "medallion": "DataPipeline"},
+      "transformacion": {"silver": "Lakehouse"},
+      "consumo": {"gold": "Lakehouse"}
+    }
+  }
+}

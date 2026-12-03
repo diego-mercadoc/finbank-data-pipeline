@@ -1,0 +1,30 @@
+{
+  "identity": "id-finbank-analista-dev",
+  "role": "Storage Blob Data Reader",
+  "roleScope": "gold",
+  "runId": "3d400139-3f2d-469e-ac6d-4ee35ac74af3",
+  "pipelineStatus": "Failed",
+  "results": [
+    {
+      "layer": "bronze",
+      "status": "Failed",
+      "permissionDenied": true,
+      "errorCode": "2011",
+      "objectsListed": 0
+    },
+    {
+      "layer": "silver",
+      "status": "Failed",
+      "permissionDenied": true,
+      "errorCode": "2011",
+      "objectsListed": 0
+    },
+    {
+      "layer": "gold",
+      "status": "Succeeded",
+      "permissionDenied": false,
+      "errorCode": "",
+      "objectsListed": 1
+    }
+  ]
+}

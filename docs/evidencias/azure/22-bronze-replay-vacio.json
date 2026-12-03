@@ -1,0 +1,22 @@
+{
+  "schema": "origen",
+  "transport": "iso_v2",
+  "startedUtc": "2026-11-28T00:26:35.052486+00:00",
+  "runId": "a602893b-a775-4041-b7c9-fb2e82447efd",
+  "status": "Succeeded",
+  "lower": "0x000000000009A834",
+  "upperExclusive": "0x000000000009A83B",
+  "directory": "origen/iso_v2/2026/11/28/cf064907-5ef3-4c9d-b6d4-9dd776cd31e6",
+  "expectedByTable": {
+    "TB_CLIENTES_CORE": 0,
+    "TB_PRODUCTOS_CAT": 0,
+    "TB_MOV_FINANCIEROS": 0,
+    "TB_OBLIGACIONES": 0,
+    "TB_SUCURSALES_RED": 0,
+    "TB_COMISIONES_LOG": 0
+  },
+  "rowsCopied": 0,
+  "filesWritten": 0,
+  "checkpointAdvanced": true,
+  "copies": []
+}

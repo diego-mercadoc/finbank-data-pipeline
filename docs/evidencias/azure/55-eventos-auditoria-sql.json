@@ -1,0 +1,45 @@
+{
+  "observedUtc": "2026-11-29T21:24:36.339224+00:00",
+  "source": "Azure Monitor Logs REST API",
+  "windowStartUtc": "2026-11-27T00:00:00Z",
+  "query": "union isfuzzy=true (SQLSecurityAuditEvents | where TimeGenerated >= datetime(2026-11-27T00:00:00Z) | extend origen='SQLSecurityAuditEvents'), (AzureDiagnostics | where TimeGenerated >= datetime(2026-11-27T00:00:00Z) and Category == 'SQLSecurityAuditEvents' | extend origen='AzureDiagnostics') | summarize eventos=count(), ultimo=max(TimeGenerated) by origen",
+  "rows": [
+    [
+      "AzureDiagnostics",
+      21,
+      "2026-11-29T08:18:37.4122163Z"
+    ]
+  ],
+  "partial": false,
+  "breakdownQuery": "AzureDiagnostics\n| where TimeGenerated >= datetime(2026-11-27T00:00:00Z) and Category == 'SQLSecurityAuditEvents'\n| extend action=tostring(column_ifexists('action_name_s','')), actionId=tostring(column_ifexists('action_id_s','')), succeeded=tostring(column_ifexists('succeeded_s','')), database=tostring(column_ifexists('database_name_s',''))\n| summarize events=count(), lastEvent=max(TimeGenerated), hasPrincipal=countif(isnotempty(tostring(column_ifexists('server_principal_name_s',''))) or isnotempty(tostring(column_ifexists('database_principal_name_s','')))) by action, actionId, succeeded, database\n| order by lastEvent desc",
+  "breakdown": [
+    {
+      "action": "AUDIT SESSION CHANGED",
+      "actionId": "AUSC",
+      "succeeded": "true",
+      "database": "",
+      "events": 9,
+      "lastEvent": "2026-11-29T08:18:37.4122163Z",
+      "hasPrincipal": 9
+    },
+    {
+      "action": "RPC COMPLETED",
+      "actionId": "RCM ",
+      "succeeded": "true",
+      "database": "finbank-origen",
+      "events": 6,
+      "lastEvent": "2026-11-29T08:03:02.1499296Z",
+      "hasPrincipal": 6
+    },
+    {
+      "action": "DATABASE AUTHENTICATION SUCCEEDED",
+      "actionId": "DBAS",
+      "succeeded": "true",
+      "database": "finbank-origen",
+      "events": 6,
+      "lastEvent": "2026-11-29T08:03:01.1481458Z",
+      "hasPrincipal": 6
+    }
+  ],
+  "note": "Counts are aggregated. Principal names, statements and IP addresses are omitted. No activity was generated for this verification."
+}

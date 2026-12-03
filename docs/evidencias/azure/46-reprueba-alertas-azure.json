@@ -1,0 +1,55 @@
+{
+  "registeredUtc": "2026-11-28T03:07:42.372561+00:00",
+  "actionGroup": "finbank-monitor-dev",
+  "receiverState": "Enabled",
+  "userReportedVerifyCompleted": true,
+  "checks": [
+    {
+      "scenario": "éxito",
+      "runId": "afe11ea8-5f81-44ee-958e-41d18d3893a5",
+      "pipelineStatus": "Succeeded",
+      "alert": {
+        "atUtc": "2026-11-28T03:04:31.600316Z",
+        "name": "FinBank-dev-exito",
+        "state": "Fired"
+      },
+      "actionGroupExecutedUtc": "2026-11-28T03:04:32.1440657Z"
+    },
+    {
+      "scenario": "fallo controlado de permisos",
+      "runId": "84b2f6b7-6348-41c3-a7bc-2fb9689ea54b",
+      "pipelineStatus": "Failed",
+      "alert": {
+        "atUtc": "2026-11-28T03:03:36.3716456Z",
+        "name": "FinBank-dev-fallo",
+        "state": "Fired"
+      },
+      "actionGroupExecutedUtc": "2026-11-28T03:03:36.8779948Z"
+    },
+    {
+      "scenario": "volumen, reenvío del marcador controlado",
+      "runId": "6c99c37b-7648-45ac-9239-4e9ea3f80139",
+      "pipelineStatus": "Succeeded",
+      "alert": {
+        "atUtc": "2026-11-28T03:05:45.966101Z",
+        "name": "FinBank-dev-volumen",
+        "state": "Fired"
+      },
+      "detectorProof": "36-detector-volumen.json",
+      "actionGroupExecutedUtc": "2026-11-28T03:05:46.2791033Z"
+    }
+  ],
+  "manualActionGroupTest": {
+    "result": "Conflict",
+    "message": "Free subscription not supported"
+  },
+  "outlook": {
+    "status": "not_observed",
+    "matchingMessages": [],
+    "folders": [
+      "Inbox",
+      "Junk Email"
+    ],
+    "checkedUtc": "2026-11-28T03:10:01Z"
+  }
+}

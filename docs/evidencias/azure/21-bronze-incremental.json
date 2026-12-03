@@ -1,0 +1,41 @@
+{
+  "schema": "origen",
+  "transport": "iso_v2",
+  "startedUtc": "2026-11-28T00:21:38.702907+00:00",
+  "runId": "aab5eb73-c854-42ff-974d-75a33ba9bd74",
+  "status": "Succeeded",
+  "lower": "0x000000000009A819",
+  "upperExclusive": "0x000000000009A834",
+  "directory": "origen/iso_v2/2026/11/28/886ca984-da3e-46ae-880b-09642c327ea2",
+  "expectedByTable": {
+    "TB_CLIENTES_CORE": 0,
+    "TB_PRODUCTOS_CAT": 0,
+    "TB_MOV_FINANCIEROS": 1,
+    "TB_OBLIGACIONES": 1,
+    "TB_SUCURSALES_RED": 0,
+    "TB_COMISIONES_LOG": 0
+  },
+  "rowsCopied": 2,
+  "filesWritten": 2,
+  "checkpointAdvanced": true,
+  "copies": [
+    {
+      "name": "CopiarTabla",
+      "status": "Succeeded",
+      "rowsRead": 1,
+      "rowsCopied": 1,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "CopiarTabla",
+      "status": "Succeeded",
+      "rowsRead": 1,
+      "rowsCopied": 1,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    }
+  ]
+}

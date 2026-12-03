@@ -1,0 +1,46 @@
+{
+  "runId": "0590c2d6-86e1-4813-96aa-4ce75c2064c6",
+  "status": "Succeeded",
+  "activities": [
+    {
+      "name": "Preparar",
+      "state": "Succeeded",
+      "durationMs": 8476,
+      "rows": 2,
+      "directory": "origen_dev/iso_v2/2026/11/28/0590c2d6-86e1-4813-96aa-4ce75c2064c6"
+    },
+    {
+      "name": "SiHayCambios",
+      "state": "Succeeded",
+      "durationMs": 1022161
+    },
+    {
+      "name": "Bronze",
+      "state": "Succeeded",
+      "durationMs": 94844,
+      "childRunId": "e5c18c4f-9f96-4cda-b9b3-4205876e93ce"
+    },
+    {
+      "name": "Staging",
+      "state": "Succeeded",
+      "durationMs": 69420,
+      "childRunId": "d8394178-3993-42b8-85e5-8c2bacbd30f0"
+    },
+    {
+      "name": "SilverGoldCalidad",
+      "state": "Succeeded",
+      "durationMs": 70481
+    },
+    {
+      "name": "Publicar",
+      "state": "Succeeded",
+      "durationMs": 700374,
+      "childRunId": "3c447a8a-80f1-435f-9d1a-28fe89b23ccd"
+    },
+    {
+      "name": "Confirmar",
+      "state": "Succeeded",
+      "durationMs": 82482
+    }
+  ]
+}

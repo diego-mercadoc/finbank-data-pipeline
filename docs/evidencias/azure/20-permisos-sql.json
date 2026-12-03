@@ -1,0 +1,32 @@
+{
+  "entorno": "Azure SQL",
+  "fecha_utc": "2026-11-28T00:20:58.440456+00:00",
+  "rol": "finbank_analista",
+  "mecanismo": "EXECUTE AS USER",
+  "resultados": [
+    {
+      "object": "gold.kpis_diarios_cartera",
+      "action": "SELECT",
+      "allowed": true,
+      "rows": 340
+    },
+    {
+      "object": "stage.TB_MOV_FINANCIEROS",
+      "action": "SELECT",
+      "allowed": false,
+      "rows": null
+    },
+    {
+      "object": "silver.movimientos",
+      "action": "SELECT",
+      "allowed": false,
+      "rows": null
+    },
+    {
+      "object": "gold.kpis_diarios_cartera",
+      "action": "UPDATE",
+      "allowed": false,
+      "rows": null
+    }
+  ]
+}

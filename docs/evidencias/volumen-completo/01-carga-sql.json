@@ -1,0 +1,65 @@
+{
+  "entorno": "PostgreSQL local",
+  "motor": "PostgreSQL 17.2 on x86_64-windows, compiled by msvc-19.42.34435, 64-bit",
+  "fecha_utc": "2026-11-26T23:39:07.791101+00:00",
+  "conteos": {
+    "TB_SUCURSALES_RED": 200,
+    "TB_PRODUCTOS_CAT": 50,
+    "clientes_score_nulo": 511,
+    "TB_CLIENTES_CORE": 10000,
+    "TB_OBLIGACIONES": 30000,
+    "TB_COMISIONES_LOG": 80000,
+    "TB_MOV_FINANCIEROS": 500000,
+    "movimientos_fechas_validas_distintas": 446,
+    "origen.cambios": 620250,
+    "movimientos_meses_validos_distintos": 15
+  },
+  "manifest": {
+    "profile": "full",
+    "seed": 7253,
+    "tables": {
+      "TB_CLIENTES_CORE": {
+        "rows": 10000,
+        "sha256": {
+          "csv": "e4e8a33f9e26783f96f94a082466430a83a025bf39275e0be418d3f7737c6717",
+          "jsonl": "7f9d50ba58b4bf3ffc2646b49f516beb4950c583bf65f0178ce40acf5f428215"
+        }
+      },
+      "TB_PRODUCTOS_CAT": {
+        "rows": 50,
+        "sha256": {
+          "csv": "d1314a394fac50871405524b54ef6001a1fd9c7295b10f118e4b4cb2708fea5e",
+          "jsonl": "e48065a32436b0c88b258772020f00c31f2d828b7a29ab3c958bfafbd0abc4d8"
+        }
+      },
+      "TB_SUCURSALES_RED": {
+        "rows": 200,
+        "sha256": {
+          "csv": "c44ab401652bcc5a2ad2648d9c2182b5f2cfa718958d7c85ba949f48491adfce",
+          "jsonl": "95ccf90633c94f809b33c68ed90487bac74472bff35b1741cd65741540d18b62"
+        }
+      },
+      "TB_MOV_FINANCIEROS": {
+        "rows": 500000,
+        "sha256": {
+          "csv": "080391cee4e5b8fd27baea8fe8db482a5fad69834a2751ea26a2a5ec4a7e7bac",
+          "jsonl": "903a62d850d68d230d02311dd01e45f27608bd84b2541a81f2866d41ca4ec4c8"
+        }
+      },
+      "TB_OBLIGACIONES": {
+        "rows": 30000,
+        "sha256": {
+          "csv": "30edb6115fd126efa981778918ac15c4e0cc8a2e7feed8db93e8e7e5495d0e63",
+          "jsonl": "c67fcab35f87c3e82a4dc0c4fea932363d66cee1495a541c8d5f197281f64426"
+        }
+      },
+      "TB_COMISIONES_LOG": {
+        "rows": 80000,
+        "sha256": {
+          "csv": "f7c69c1defcc3f2b57265c766710cc7afed519ba9a1de4c27cd287b730627b4f",
+          "jsonl": "1a7cf0bc0f8f3372a855a41b621e02888e11ecb3ae6d2ce72e09795f6144687a"
+        }
+      }
+    }
+  }
+}

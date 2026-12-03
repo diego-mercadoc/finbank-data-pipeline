@@ -1,0 +1,20 @@
+{
+  "trigger": "FinBankDev0200CDMX",
+  "pipeline": "FinBankMedallonDev",
+  "state": "Started",
+  "observedUtc": "2026-11-28T00:52:46.287356+00:00",
+  "recurrence": {
+    "frequency": "Day",
+    "interval": 1,
+    "startTime": "2026-11-28T00:42:26Z",
+    "timeZone": "UTC",
+    "schedule": {
+      "hours": [
+        8
+      ],
+      "minutes": [
+        0
+      ]
+    }
+  }
+}

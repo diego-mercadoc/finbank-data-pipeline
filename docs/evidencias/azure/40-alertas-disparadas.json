@@ -1,0 +1,17 @@
+[
+  {
+    "name": "FinBank-dev-volumen",
+    "condition": "Fired",
+    "firedUtc": "2026-11-28T00:42:09.9687292Z"
+  },
+  {
+    "name": "FinBank-dev-exito",
+    "condition": "Fired",
+    "firedUtc": "2026-11-28T00:39:42.292378Z"
+  },
+  {
+    "name": "FinBank-dev-fallo",
+    "condition": "Fired",
+    "firedUtc": "2026-11-28T00:39:29.2690866Z"
+  }
+]

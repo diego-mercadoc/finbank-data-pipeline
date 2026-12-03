@@ -1,0 +1,9 @@
+{
+  "registeredUtc": "2026-11-28T03:07:42.372561+00:00",
+  "sqlDbAudit": "Enabled",
+  "azureMonitorTargetEnabled": true,
+  "sqlDiagnosticCategory": "SQLSecurityAuditEvents",
+  "workspaceQuery": "union isfuzzy=true\n    (SQLSecurityAuditEvents | where TimeGenerated>ago(1d) | extend auditTable=\"SQLSecurityAuditEvents\"),\n    (AzureDiagnostics | where TimeGenerated>ago(1d) and Category==\"SQLSecurityAuditEvents\" | extend auditTable=\"AzureDiagnostics\")\n    | summarize eventos=count(), ultimo=max(TimeGenerated) by auditTable",
+  "successfullyQueriedLogAnalytics": true,
+  "resultRows": 0
+}

@@ -1,0 +1,18 @@
+{
+  "profile": "full",
+  "timestampUtc": "2026-11-28T00:23:50.459766+00:00",
+  "facts": {
+    "fact_transacciones": {
+      "rows": 499997,
+      "sha256": "127018990FC2F9712A209D4C679B4803EC9D399730A2AF8971B77FF89E432B2E"
+    },
+    "fact_cartera": {
+      "rows": 30000,
+      "sha256": "FD8DE206B49426677BDDC909A6AA457DD1CD077D900BEC56689FDE7AFD7ED97B"
+    },
+    "fact_rentabilidad_cliente": {
+      "rows": 150000,
+      "sha256": "8EFC7CEA33AC257BE54FC71D276B7C8D60D7ED2AEF4E6C60CA2EBEEAD8674377"
+    }
+  }
+}

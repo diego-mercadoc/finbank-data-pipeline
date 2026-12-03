@@ -1,0 +1,18 @@
+{
+  "runId": "fcdddb2e-003b-41de-8b0a-dff88839b105",
+  "status": "Succeeded",
+  "detector": "Azure SQL",
+  "historyType": "synthetic test fixture",
+  "history": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+  ],
+  "current": 300,
+  "relativeChange": 2,
+  "exactlyThirtyPercentAlerts": false
+}

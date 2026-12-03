@@ -1,0 +1,62 @@
+{
+  "stage": "stage",
+  "bronzeRunId": "dcd3466f-1d4a-4662-9bee-a0278eadbb98",
+  "runId": "0213f502-fe29-4d62-bb22-041110556cef",
+  "status": "Succeeded",
+  "copies": [
+    {
+      "name": "Stage_TB_CLIENTES_CORE",
+      "status": "Succeeded",
+      "rowsRead": 10000,
+      "rowsCopied": 10000,
+      "filesWritten": null,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "Stage_TB_MOV_FINANCIEROS",
+      "status": "Succeeded",
+      "rowsRead": 500000,
+      "rowsCopied": 500000,
+      "filesWritten": null,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "Stage_TB_SUCURSALES_RED",
+      "status": "Succeeded",
+      "rowsRead": 200,
+      "rowsCopied": 200,
+      "filesWritten": null,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "Stage_TB_OBLIGACIONES",
+      "status": "Succeeded",
+      "rowsRead": 30000,
+      "rowsCopied": 30000,
+      "filesWritten": null,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "Stage_TB_COMISIONES_LOG",
+      "status": "Succeeded",
+      "rowsRead": 80000,
+      "rowsCopied": 80000,
+      "filesWritten": null,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "Stage_TB_PRODUCTOS_CAT",
+      "status": "Succeeded",
+      "rowsRead": 50,
+      "rowsCopied": 50,
+      "filesWritten": null,
+      "errorCode": "",
+      "errorMessage": ""
+    }
+  ]
+}

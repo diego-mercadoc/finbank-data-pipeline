@@ -1,0 +1,65 @@
+{
+  "fecha_utc": "2026-11-27T00:40:16.037386+00:00",
+  "ruta_a_inicial": "3512c869-a82a-41a8-85c0-6bf7fa42277c",
+  "ruta_a_incremental": "cc1d0255-1847-401b-b0e5-f2021a869988",
+  "ruta_b_inicial_con_cambios_ya_presentes": "a607d32c-8885-46a1-9495-b5c09c1b9e4d",
+  "lectura_como_analista": true,
+  "relaciones_gold_equivalentes": {
+    "dim_clientes": {
+      "filas": 150,
+      "sha256": "b10ccf4af3f70b93850eb47e146204d632b215d3138ce9c9d04759e41644cf50"
+    },
+    "dim_productos": {
+      "filas": 12,
+      "sha256": "9e7c71316717fddeff1deaf90626d472bc12a5b33336ef25eaced1c8a43bb861"
+    },
+    "dim_canal": {
+      "filas": 4,
+      "sha256": "03e58adf3149807a42c6dc533cc19924ea1ce62ceaad6b749077b32e4a96c36c"
+    },
+    "dim_geografia": {
+      "filas": 5,
+      "sha256": "ecf42bc80ac6c5c6faf277778a7ed5c2c2636e63aac67ebfa44916da4844ac36"
+    },
+    "fact_transacciones": {
+      "filas": 6498,
+      "sha256": "67999d4ab2ac2a54f5761650f8935f5dfe854a31461699f237444d07dd3e2af0"
+    },
+    "fact_cartera": {
+      "filas": 450,
+      "sha256": "54045a914f5bb99f9526a7e55e8bc4cd9e0293ec1b171cb0d810dc611df2f136"
+    },
+    "fact_rentabilidad_cliente": {
+      "filas": 2250,
+      "sha256": "e1194a4c79f743ada85f67f1fd20e38d5575bde9d1e370389aa3239616e10d2c"
+    },
+    "kpis_diarios_cartera": {
+      "filas": 69,
+      "sha256": "e2cfce0616d092c5278e6a9f4e742367c9591adaab8492b380143322af567abb"
+    },
+    "agregado_regulatorio_diario": {
+      "filas": 6014,
+      "sha256": "5522c9d7e7896cb5c5805fcc60f21aa60c22691dbfb6dfdd6803bdcd3426a5aa"
+    },
+    "cuentas_activas_por_producto": {
+      "filas": 3681,
+      "sha256": "5175f8e96c5b7907c3375e12e56209d82413e54c3d9696b250120e3a990941f7"
+    },
+    "perfil_comercial": {
+      "filas": 150,
+      "sha256": "f51e885cd43223a071e7d4b2ec60bc27838b25dc03f1658093f4b0a579cddc13"
+    }
+  },
+  "repeticion_mismo_lote": {
+    "revisiones": 2,
+    "manifiesto_identico": true,
+    "archivos_sha256_verificados": 2
+  },
+  "escritor_concurrente": {
+    "espera_observada": true,
+    "ejecucion": "2dc77b50-ef1a-4320-9938-59b149d4f609",
+    "filas": 1,
+    "reejecucion": "32899b93-6d0f-443d-90b5-591bc0f001b2",
+    "filas_reejecucion": 0
+  }
+}

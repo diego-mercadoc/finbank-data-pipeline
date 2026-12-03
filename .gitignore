@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+*.pdf
+*.tfstate*
+.terraform/
+.env
+.env.*
+*.db
+*.log
+*.pem
+*.key
+/var/

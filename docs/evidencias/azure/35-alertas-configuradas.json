@@ -1,0 +1,24 @@
+{
+  "actionGroup": "finbank-monitor-dev",
+  "receiverType": "Email",
+  "rules": [
+    {
+      "Name": "FinBank-dev-fallo",
+      "Severity": 2,
+      "Metric": "PipelineFailedRuns",
+      "Pipeline": "FinBankMedallonDev FinBankVerificarAccesoAdls"
+    },
+    {
+      "Name": "FinBank-dev-exito",
+      "Severity": 4,
+      "Metric": "PipelineSucceededRuns",
+      "Pipeline": "FinBankMedallonDev"
+    },
+    {
+      "Name": "FinBank-dev-volumen",
+      "Severity": 3,
+      "Metric": "PipelineSucceededRuns",
+      "Pipeline": "FinBankAvisoVolumen"
+    }
+  ]
+}

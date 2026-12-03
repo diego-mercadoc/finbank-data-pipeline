@@ -1,0 +1,172 @@
+{
+  "profile": "full",
+  "runId": "4687f76f-8aca-4c99-9c12-25f981de1903",
+  "status": "Succeeded",
+  "directory": "full/2026/11/28/003345",
+  "rowsCopied": 1533260,
+  "filesWritten": 18,
+  "copies": [
+    {
+      "name": "ExportarTabla",
+      "status": "Succeeded",
+      "rowsRead": 200,
+      "rowsCopied": 200,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "ExportarTabla",
+      "status": "Succeeded",
+      "rowsRead": 50,
+      "rowsCopied": 50,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "ExportarTabla",
+      "status": "Succeeded",
+      "rowsRead": 10000,
+      "rowsCopied": 10000,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "ExportarTabla",
+      "status": "Succeeded",
+      "rowsRead": 30000,
+      "rowsCopied": 30000,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "ExportarTabla",
+      "status": "Succeeded",
+      "rowsRead": 499998,
+      "rowsCopied": 499998,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "ExportarTabla",
+      "status": "Succeeded",
+      "rowsRead": 80000,
+      "rowsCopied": 80000,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "ExportarTabla",
+      "status": "Succeeded",
+      "rowsRead": 3,
+      "rowsCopied": 3,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "ExportarTabla",
+      "status": "Succeeded",
+      "rowsRead": 50,
+      "rowsCopied": 50,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "ExportarTabla",
+      "status": "Succeeded",
+      "rowsRead": 10000,
+      "rowsCopied": 10000,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "ExportarTabla",
+      "status": "Succeeded",
+      "rowsRead": 499998,
+      "rowsCopied": 499998,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "ExportarTabla",
+      "status": "Succeeded",
+      "rowsRead": 4,
+      "rowsCopied": 4,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "ExportarTabla",
+      "status": "Succeeded",
+      "rowsRead": 5,
+      "rowsCopied": 5,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "ExportarTabla",
+      "status": "Succeeded",
+      "rowsRead": 340,
+      "rowsCopied": 340,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "ExportarTabla",
+      "status": "Succeeded",
+      "rowsRead": 30000,
+      "rowsCopied": 30000,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "ExportarTabla",
+      "status": "Succeeded",
+      "rowsRead": 150000,
+      "rowsCopied": 150000,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "ExportarTabla",
+      "status": "Succeeded",
+      "rowsRead": 10000,
+      "rowsCopied": 10000,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "ExportarTabla",
+      "status": "Succeeded",
+      "rowsRead": 190312,
+      "rowsCopied": 190312,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    },
+    {
+      "name": "ExportarTabla",
+      "status": "Succeeded",
+      "rowsRead": 22300,
+      "rowsCopied": 22300,
+      "filesWritten": 1,
+      "errorCode": "",
+      "errorMessage": ""
+    }
+  ]
+}

@@ -1,4 +1,22 @@
-# Banca y servicios financieros · Microsoft Azure
+# FinBank · Incremental banking data on Azure
+
+[Portfolio](https://github.com/diego-mercadoc) / Data engineering · [Run evidence](docs/evidencias/README.md) · [SQL transformations](pipelines/azure-silver-gold.sql) · [Data model](docs/er.md)
+
+**Can the same banking batch run twice without changing the delinquency metrics?** I tested that question with synthetic financial records. Azure Data Factory moved changes from Azure SQL into ADLS Gen2. SQL quality checks separated invalid records before aggregation.
+
+| Run | Recorded result |
+|---|---|
+| Initial load | 620,250 rows in six Parquet files |
+| Incremental load | One insert and one update |
+| No new changes | Zero rows copied |
+| Quality checks | Nine checks passed and three rows went to quarantine |
+| Replay | The digests of all three Gold fact tables stayed unchanged |
+
+The [Azure checklist](docs/checklist-azure.md) documents the runs. The [local demo](orchestration/demo.py) uses PostgreSQL so the transformation logic can also be explored outside Azure.
+
+## Guía técnica en español
+
+---
 
 FinBank es un proyecto de banca y servicios financieros. El caso se eligió por la afinidad con datos financieros y porque permite seguir un cambio en una obligación hasta el indicador de mora. El pipeline usa Azure SQL Database, Data Factory y ADLS Gen2 en Central US. La cuenta tenía acceso a la prueba de Power BI, pero el portal no ofrecía capacidad de prueba de Fabric. PostgreSQL y Python sirvieron para probar la lógica con datos sintéticos antes de llevarla a Azure. En la [checklist](docs/checklist-azure.md) están las rutas del portal y los resultados de las ejecuciones.
 
